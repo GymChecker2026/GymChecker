@@ -55,6 +55,15 @@
   },
   {
     "gym_id": "dbc-tsunashima",
+    "date": "2026-11-30",
+    "type": "時間変更",
+    "note": "営業開始時間を10:00から13:00に変更（閉店時間は通常通り23:00）",
+    "gym_name": null,
+    "source_url": "https://www.d-b-c.jp/tsunashima/2026/11/10220/",
+    "published": "2026-11-29"
+  },
+  {
+    "gym_id": "dbc-tsunashima",
     "date": "2026-11-21",
     "type": "時間変更",
     "note": "貸切営業のため18:00までの営業",
