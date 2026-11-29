@@ -4537,10 +4537,30 @@
       ]
     },
     "bc-shinjuku::https://b-camp.jp/shinjuku/route/": {
-      "text_hash": "df8723a8f8c5e0de5126c27c90a828eef184bf1fe12e3c1ced64ff42410f6981",
-      "last_changed_at": "2026-10-29T06:53:01+09:00",
-      "published": "2026-10-29",
+      "text_hash": "c4d730dcba7c68e632ad7763c03b262765a6d95e790c485714b386a40461f18b",
+      "last_changed_at": "2026-11-30T08:18:54+09:00",
+      "published": "2026-11-30",
       "events": [
+        {
+          "date": "2026-12-07",
+          "type": "エリア制限",
+          "note": "King Cobra～SunnySide セットスケジュール"
+        },
+        {
+          "date": "2026-12-08",
+          "type": "エリア制限",
+          "note": "King Cobra～SunnySide セットスケジュール"
+        },
+        {
+          "date": "2026-11-21",
+          "type": "エリア制限",
+          "note": "YosemiteFall～CandyLand セットスケジュール"
+        },
+        {
+          "date": "2026-11-22",
+          "type": "エリア制限",
+          "note": "YosemiteFall～CandyLand セットスケジュール"
+        },
         {
           "date": "2026-11-09",
           "type": "エリア制限",
@@ -4580,79 +4600,40 @@
           "date": "2026-10-27",
           "type": "エリア制限",
           "note": "YosemiteFall～CandyLand セットスケジュール"
-        },
-        {
-          "date": "2026-09-07",
-          "type": "エリア制限",
-          "note": "King Cobra～SunnySide セットスケジュール"
-        },
-        {
-          "date": "2026-09-08",
-          "type": "エリア制限",
-          "note": "King Cobra～SunnySide セットスケジュール"
-        },
-        {
-          "date": "2026-09-28",
-          "type": "エリア制限",
-          "note": "YosemiteFall～CandyLand セットスケジュール"
-        },
-        {
-          "date": "2026-09-29",
-          "type": "エリア制限",
-          "note": "YosemiteFall～CandyLand セットスケジュール"
-        },
-        {
-          "date": "2026-08-12",
-          "type": "エリア制限",
-          "note": "King Cobra～SunnySide セットスケジュール"
-        },
-        {
-          "date": "2026-08-13",
-          "type": "エリア制限",
-          "note": "King Cobra～SunnySide セットスケジュール"
-        },
-        {
-          "date": "2026-08-24",
-          "type": "エリア制限",
-          "note": "YosemiteFall～CandyLand セットスケジュール"
-        },
-        {
-          "date": "2026-08-25",
-          "type": "エリア制限",
-          "note": "YosemiteFall～CandyLand セットスケジュール"
         }
       ]
     },
     "bc-shinjuku::https://b-camp.jp/shinjuku/pickup/": {
-      "text_hash": "79b71dc2c09ecccb7909a0bdf44a856e46e95fca8768230300b5476469ffb842",
-      "last_changed_at": "2026-11-26T13:12:19+09:00",
-      "published": "2026-11-26",
-      "events": []
+      "text_hash": "95ba8b8cf90fa58263fdd81c4fb29104af9cd81a7ce1fff173657c980f0b76c3",
+      "last_changed_at": "2026-11-30T08:18:54+09:00",
+      "published": "2026-11-30",
+      "events": [
+        {
+          "date": "2026-01-02",
+          "type": "時間変更",
+          "note": "営業時間短縮"
+        }
+      ]
     },
     "bc-shinbashi::https://b-camp.jp/shinbashi/pickup/": {
-      "text_hash": "59ac4c7c80d355c19442bc42c7b21fd01c4195a310a1bcf13cf2bcf9ff75153d",
-      "last_changed_at": "2026-11-28T12:59:33+09:00",
-      "published": "2026-11-28",
+      "text_hash": "aed2eecc91bdf6606621c0259e9601febcd3864c558f9f854da25ba3a6062cca",
+      "last_changed_at": "2026-11-30T08:18:54+09:00",
+      "published": "2026-11-30",
       "events": [
         {
           "date": "2026-12-14",
           "type": "休業",
-          "note": "ルートセット作業に伴う臨時休業"
-        },
-        {
-          "date": "2027-07-25",
-          "type": "休業",
-          "note": "店舗閉店"
+          "note": "ルートセット作業のため臨時休業"
         },
         {
           "date": "2026-11-16",
           "type": "休業",
-          "note": "ルートセット作業に伴う臨時休業"
+          "note": "ルートセット作業のため臨時休業"
         },
         {
           "date": "2026-10-19",
           "type": "休業",
-          "note": "ルートセット作業に伴う臨時休業"
+          "note": "ルートセット作業のため臨時休業"
         }
       ]
     },
