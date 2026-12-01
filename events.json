@@ -1585,57 +1585,12 @@
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-12-29",
-    "type": "時間変更",
-    "note": "営業時間が通常と異なる",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-12-30",
-    "type": "時間変更",
-    "note": "年末営業最終日",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2027-01-01",
-    "type": "休業",
-    "note": "年始休業",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2027-01-02",
-    "type": "休業",
-    "note": "年始休業",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2027-01-03",
-    "type": "時間変更",
-    "note": "年始営業再開",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
     "date": "2026-10-29",
     "type": "休業",
     "note": "3周年イベントに伴う臨時休業",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
+    "published": "2026-12-01"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1644,7 +1599,7 @@
     "note": "3周年イベントに伴う臨時休業",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
+    "published": "2026-12-01"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1653,7 +1608,25 @@
     "note": "18:00閉店",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-11-27"
+    "published": "2026-12-01"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-12-29",
+    "type": "時間変更",
+    "note": "営業時間が通常と異なる",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
+    "published": "2026-12-01"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-12-30",
+    "type": "時間変更",
+    "note": "年末営業最終日",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
+    "published": "2026-12-01"
   },
   {
     "gym_id": "bc-higashimurayama",
