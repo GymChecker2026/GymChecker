@@ -20,8 +20,8 @@
     "sha256": "db30b61203b1769052b61b02eca86d47514a6f9b5e64989016a0d7bf340635c6"
   },
   "rocky-ryogoku:1": {
-    "url": "https://www.rockyclimbing.com/img/set_195.png",
-    "sha256": "db30b61203b1769052b61b02eca86d47514a6f9b5e64989016a0d7bf340635c6"
+    "url": "https://www.rockyclimbing.com/img/set_203.png",
+    "sha256": "d47420c151695d59f2322a4dfa469437ea1ffa98a333939548bb22bb9b4645e4"
   },
   "rocky-inzai:0": {
     "url": "https://www.rockyclimbing.com/img/set_194.png",
@@ -44,7 +44,7 @@
     "sha256": "3fbbe87daec0ee747f983eb4c2209dff1ffb7b563f85a31a00c10e5484a25aa3"
   },
   "rocky-funabashi:1": {
-    "url": "https://www.rockyclimbing.com/img/set_196.png",
-    "sha256": "3fbbe87daec0ee747f983eb4c2209dff1ffb7b563f85a31a00c10e5484a25aa3"
+    "url": "https://www.rockyclimbing.com/img/set_202.png",
+    "sha256": "84f448897b257461e1ca8a1e8a867fc3242c99d500eccbd3c2d63408bcf8f871"
   }
 }
