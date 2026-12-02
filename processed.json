@@ -3097,6 +3097,45 @@
           "note": "終日休業"
         }
       ]
+    },
+    "https://www.d-b-c.jp/tamachi-news/12%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/": {
+      "published": "2026-12-02",
+      "events": []
+    },
+    "https://pump-climbing.com/gym/akiba/12%e6%9c%88%e3%81%ae%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/blog-news/": {
+      "published": "2026-12-02",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "type": "休業",
+          "note": "施設メンテナンス"
+        }
+      ]
+    },
+    "https://pump-climbing.com/gym/pump1/12%e6%9c%88%e6%9c%80%e5%88%9d%e3%81%ae%e4%b8%ad%e7%b4%9a%e9%81%93%e5%a0%b4%e2%80%bc/": {
+      "published": "2026-12-02",
+      "events": [
+        {
+          "date": "2026-12-09",
+          "type": "イベント",
+          "note": "中級道場"
+        }
+      ]
+    },
+    "https://pump-climbing.com/gym/pump2/pump2-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/": {
+      "published": "2026-12-02",
+      "events": [
+        {
+          "date": "2026-12-30",
+          "type": "時間変更",
+          "note": "特別営業、祝日料金"
+        },
+        {
+          "date": "2027-01-02",
+          "type": "時間変更",
+          "note": "特別営業、祝日料金"
+        }
+      ]
     }
   },
   "pages": {
@@ -3234,49 +3273,49 @@
       ]
     },
     "noborock-shibuya::https://noborock-climbing.com/program/shibuya/": {
-      "text_hash": "df215f34d80ec99bf9d465a376d14f62ddf41131688f65ee6a1ac2d42b986a0f",
-      "last_changed_at": "2026-12-01T16:53:50+09:00",
-      "published": "2026-12-01",
+      "text_hash": "7d86bb913222b43cc03f6cfe83e3e7a9d00d5d1f9d8cf87d3ca9c15a13dd5c07",
+      "last_changed_at": "2026-12-02T23:37:11+09:00",
+      "published": "2026-12-02",
       "events": [
         {
-          "date": "2026-10-27",
+          "date": "2025-10-27",
           "type": "セット完了",
           "note": "ルートセット完了",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-11-23",
+          "date": "2025-11-23",
           "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-11-24",
+          "date": "2025-11-24",
           "type": "休業",
           "note": "",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-11-25",
+          "date": "2025-11-25",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-11-01",
+          "date": "2025-11-01",
           "type": "エリア制限",
           "note": "1F 17:00 close",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-11-02",
+          "date": "2025-11-02",
           "type": "エリア制限",
           "note": "1F 終日 close",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-11-03",
-          "type": "時間変更",
+          "date": "2025-11-03",
+          "type": "エリア制限",
           "note": "1F 15:30 open",
           "gym_name": "渋谷店"
         },
@@ -3287,127 +3326,127 @@
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-12-01",
+          "date": "2025-12-01",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "大宮店"
         },
         {
-          "date": "2026-12-01",
+          "date": "2025-12-01",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "高田馬場店"
         },
         {
-          "date": "2026-12-06",
+          "date": "2025-12-06",
           "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "池袋店"
         },
         {
-          "date": "2026-12-06",
+          "date": "2025-12-06",
           "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "浅草店"
         },
         {
-          "date": "2026-12-07",
+          "date": "2025-12-07",
           "type": "休業",
           "note": "ルートセット",
           "gym_name": "池袋店"
         },
         {
-          "date": "2026-12-07",
+          "date": "2025-12-07",
           "type": "休業",
           "note": "ルートセット",
           "gym_name": "浅草店"
         },
         {
-          "date": "2026-12-08",
+          "date": "2025-12-08",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "池袋店"
         },
         {
-          "date": "2026-12-08",
+          "date": "2025-12-08",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "浅草店"
         },
         {
-          "date": "2026-12-13",
+          "date": "2025-12-13",
           "type": "時間変更",
           "note": "18:45 close",
           "gym_name": "溝ノ口店"
         },
         {
-          "date": "2026-12-13",
+          "date": "2025-12-13",
           "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "町田店"
         },
         {
-          "date": "2026-12-14",
+          "date": "2025-12-14",
           "type": "休業",
           "note": "ルートセット",
           "gym_name": "溝ノ口店"
         },
         {
-          "date": "2026-12-14",
+          "date": "2025-12-14",
           "type": "休業",
           "note": "ルートセット",
           "gym_name": "町田店"
         },
         {
-          "date": "2026-12-15",
+          "date": "2025-12-15",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "溝ノ口店"
         },
         {
-          "date": "2026-12-15",
+          "date": "2025-12-15",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "町田店"
         },
         {
-          "date": "2026-12-20",
+          "date": "2025-12-20",
           "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "新宿店"
         },
         {
-          "date": "2026-12-20",
+          "date": "2025-12-20",
           "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-12-21",
+          "date": "2025-12-21",
           "type": "休業",
           "note": "ルートセット",
           "gym_name": "新宿店"
         },
         {
-          "date": "2026-12-21",
+          "date": "2025-12-21",
           "type": "休業",
           "note": "ルートセット",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-12-22",
+          "date": "2025-12-22",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "新宿店"
         },
         {
-          "date": "2026-12-22",
+          "date": "2025-12-22",
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "渋谷店"
         },
         {
-          "date": "2026-12-28",
+          "date": "2025-12-28",
           "type": "時間変更",
           "note": "18:00 close",
           "gym_name": "高田馬場店"
@@ -3415,10 +3454,16 @@
       ]
     },
     "noborock-takadanobaba::https://noborock-climbing.com/program/takadanobaba/": {
-      "text_hash": "d63c322f8596ea06a357e9a96e8350e72470c4affaf4b12d72f0a4fd20a18c74",
-      "last_changed_at": "2026-12-01T16:53:50+09:00",
-      "published": "2026-12-01",
+      "text_hash": "951be0920fa7c147915df8f4bd00b6662ba8347f70adee42d02bbfff9a76cd92",
+      "last_changed_at": "2026-12-02T23:37:11+09:00",
+      "published": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-01",
+          "type": "セット完了",
+          "note": "ルートセット完了",
+          "gym_name": "高田馬場店"
+        },
         {
           "date": "2026-12-01",
           "type": "時間変更",
@@ -3542,7 +3587,49 @@
         {
           "date": "2026-12-28",
           "type": "時間変更",
-          "note": "18:00 close",
+          "note": "18:00 close（貸切利用の為）",
+          "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2026-12-30",
+          "type": "時間変更",
+          "note": "13:00 open – 19:00 close",
+          "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "時間変更",
+          "note": "13:00 open – 19:00 close",
+          "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2027-01-01",
+          "type": "休業",
+          "note": "",
+          "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2027-01-02",
+          "type": "時間変更",
+          "note": "13:00 open – 19:00 close",
+          "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2027-01-03",
+          "type": "時間変更",
+          "note": "17:00 close",
+          "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2027-01-04",
+          "type": "休業",
+          "note": "",
+          "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2027-01-05",
+          "type": "時間変更",
+          "note": "18:30 open",
           "gym_name": "高田馬場店"
         }
       ]
@@ -3681,57 +3768,63 @@
       ]
     },
     "noborock-ikebukuro::https://noborock-climbing.com/program/ikebukuro/": {
-      "text_hash": "0ae8b16e58ed74fce3b7e0c8f8c16dc5a47549631d22b08cf79ddb639fca5346",
-      "last_changed_at": "2026-12-01T16:53:50+09:00",
-      "published": "2026-12-01",
+      "text_hash": "2bb0e28f6d99b4004403cd4aa66c52b60116d6a2ed3bec41f36d23d9c6211678",
+      "last_changed_at": "2026-12-02T23:37:11+09:00",
+      "published": "2026-12-02",
       "events": [
+        {
+          "date": "2026-11-10",
+          "type": "セット完了",
+          "note": "ルートセット完了",
+          "gym_name": "池袋店"
+        },
+        {
+          "date": "2026-12-06",
+          "type": "時間変更",
+          "note": "17:00 close",
+          "gym_name": "池袋店"
+        },
+        {
+          "date": "2026-12-06",
+          "type": "時間変更",
+          "note": "17:00 close",
+          "gym_name": "浅草店"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "休業",
+          "note": "ルートセット",
+          "gym_name": "池袋店"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "休業",
+          "note": "ルートセット",
+          "gym_name": "浅草店"
+        },
+        {
+          "date": "2026-12-08",
+          "type": "時間変更",
+          "note": "18:30 open",
+          "gym_name": "池袋店"
+        },
+        {
+          "date": "2026-12-08",
+          "type": "時間変更",
+          "note": "18:30 open",
+          "gym_name": "浅草店"
+        },
         {
           "date": "2026-12-01",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "大宮店"
         },
         {
           "date": "2026-12-01",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "高田馬場店"
-        },
-        {
-          "date": "2026-12-06",
-          "type": "時間変更",
-          "note": "17:00 close",
-          "gym_name": "池袋店"
-        },
-        {
-          "date": "2026-12-06",
-          "type": "時間変更",
-          "note": "17:00 close",
-          "gym_name": "浅草店"
-        },
-        {
-          "date": "2026-12-07",
-          "type": "エリア制限",
-          "note": "ルートセット",
-          "gym_name": "池袋店"
-        },
-        {
-          "date": "2026-12-07",
-          "type": "エリア制限",
-          "note": "ルートセット",
-          "gym_name": "浅草店"
-        },
-        {
-          "date": "2026-12-08",
-          "type": "時間変更",
-          "note": "18:30 open!",
-          "gym_name": "池袋店"
-        },
-        {
-          "date": "2026-12-08",
-          "type": "時間変更",
-          "note": "18:30 open!",
-          "gym_name": "浅草店"
         },
         {
           "date": "2026-12-13",
@@ -3747,26 +3840,26 @@
         },
         {
           "date": "2026-12-14",
-          "type": "エリア制限",
+          "type": "休業",
           "note": "ルートセット",
           "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-14",
-          "type": "エリア制限",
+          "type": "休業",
           "note": "ルートセット",
           "gym_name": "町田店"
         },
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "町田店"
         },
         {
@@ -3783,26 +3876,26 @@
         },
         {
           "date": "2026-12-21",
-          "type": "エリア制限",
+          "type": "休業",
           "note": "ルートセット",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-21",
-          "type": "エリア制限",
+          "type": "休業",
           "note": "ルートセット",
           "gym_name": "渋谷店"
         },
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "渋谷店"
         },
         {
@@ -4080,38 +4173,38 @@
       ]
     },
     "noborock-omiya::https://noborock-climbing.com/program/omiya/": {
-      "text_hash": "544fa56b0d3c8d4f4339e9ca5412fadf72bc786ea22ee086abb9c1962f29366e",
-      "last_changed_at": "2026-12-01T16:53:50+09:00",
-      "published": "2026-12-01",
+      "text_hash": "81ba6cad048b6ed85f71f09362390e7938d12a56019f7af92d68aa1660aa14bc",
+      "last_changed_at": "2026-12-02T23:37:11+09:00",
+      "published": "2026-12-02",
       "events": [
         {
-          "date": "2025-11-05",
+          "date": "2026-12-01",
           "type": "セット完了",
-          "note": "ルートセット完了",
+          "note": "ルートセット完了！",
           "gym_name": "大宮店"
         },
         {
-          "date": "2025-11-29",
+          "date": "2027-01-03",
           "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "大宮店"
         },
         {
-          "date": "2025-11-30",
+          "date": "2027-01-04",
           "type": "休業",
           "note": "",
           "gym_name": "大宮店"
         },
         {
-          "date": "2026-12-01",
+          "date": "2027-01-05",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open！",
           "gym_name": "大宮店"
         },
         {
           "date": "2026-12-01",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "高田馬場店"
         },
         {
@@ -4141,13 +4234,13 @@
         {
           "date": "2026-12-08",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "池袋店"
         },
         {
           "date": "2026-12-08",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "浅草店"
         },
         {
@@ -4177,13 +4270,13 @@
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "町田店"
         },
         {
@@ -4213,13 +4306,13 @@
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "渋谷店"
         },
         {
@@ -4699,34 +4792,84 @@
       ]
     },
     "bc-higashimurayama::https://b-camp.jp/higashimurayama/route/": {
-      "text_hash": "bf3a5e183866c43df18639a3f307b5f545d82116475468e6e17df9d115dee961",
-      "last_changed_at": "2026-11-08T06:04:20+09:00",
-      "published": "2026-11-08",
+      "text_hash": "a84c6193091d49aa539539d0c6c3801b6b65fe1497b3cd9c38eb705ad46497ae",
+      "last_changed_at": "2026-12-02T23:37:11+09:00",
+      "published": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "type": "エリア制限",
+          "note": "21:00～KWLのホールド外し"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "エリア制限",
+          "note": "一部エリア封鎖"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "時間変更",
+          "note": "強傾斜壁セットにつき18:00～OPEN"
+        },
+        {
+          "date": "2026-12-11",
+          "type": "エリア制限",
+          "note": "Sea of dreams130 Spray wallセットにつき一部封鎖"
+        },
+        {
+          "date": "2026-12-23",
+          "type": "エリア制限",
+          "note": "21:00〜Slab 92のホールド外し"
+        },
+        {
+          "date": "2026-12-24",
+          "type": "エリア制限",
+          "note": "一部エリア封鎖"
+        },
+        {
+          "date": "2026-12-25",
+          "type": "時間変更",
+          "note": "緩傾斜セットにつき18:00～OPEN"
+        },
+        {
+          "date": "2026-11-18",
+          "type": "エリア制限",
+          "note": "オープンからSea of dreams130ホールド外し"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "時間変更",
+          "note": "14:00 OPEN～緩傾斜エリア封鎖"
+        },
+        {
+          "date": "2026-11-27",
+          "type": "時間変更",
+          "note": "緩傾斜ホールド替え　18:00~ OPEN"
+        },
         {
           "date": "2026-09-30",
           "type": "エリア制限",
-          "note": "Kusa wall Leftのホールド外し"
+          "note": "21:00～Kusa wall Leftのホールド外し"
         },
         {
           "date": "2026-10-01",
-          "type": "エリア制限",
-          "note": "強傾斜エリア封鎖"
+          "type": "時間変更",
+          "note": "14:00 OPEN～強傾斜エリア封鎖"
         },
         {
           "date": "2026-10-02",
-          "type": "エリア制限",
-          "note": "強傾斜ホールド替え"
+          "type": "時間変更",
+          "note": "強傾斜ホールド替え　18:00 OPEN"
         },
         {
           "date": "2026-10-27",
           "type": "エリア制限",
-          "note": "緩傾斜ホールド外し"
+          "note": "オープン前に緩傾斜ホールド外し"
         },
         {
           "date": "2026-10-28",
           "type": "エリア制限",
-          "note": "強傾斜エリア順次外し"
+          "note": "20:00 〜強傾斜エリア順次外し"
         },
         {
           "date": "2026-10-29",
@@ -4737,74 +4880,39 @@
           "date": "2026-10-30",
           "type": "休業",
           "note": "全面セットのため臨時休業"
-        },
-        {
-          "date": "2026-10-31",
-          "type": "イベント",
-          "note": "３rd Anniversary"
-        },
-        {
-          "date": "2026-09-02",
-          "type": "エリア制限",
-          "note": "Kusa wall Leftのホールド外し"
-        },
-        {
-          "date": "2026-09-03",
-          "type": "エリア制限",
-          "note": "強傾斜エリア封鎖"
-        },
-        {
-          "date": "2026-09-04",
-          "type": "エリア制限",
-          "note": "強傾斜ホールド替え"
-        },
-        {
-          "date": "2026-09-23",
-          "type": "エリア制限",
-          "note": "Slab 92のホールド外し"
-        },
-        {
-          "date": "2026-09-24",
-          "type": "エリア制限",
-          "note": "緩傾斜エリア封鎖"
-        },
-        {
-          "date": "2026-09-25",
-          "type": "エリア制限",
-          "note": "緩傾斜ホールド替え"
-        },
-        {
-          "date": "2026-11-18",
-          "type": "エリア制限",
-          "note": "Sea of dreams130ホールド外し"
-        },
-        {
-          "date": "2026-11-20",
-          "type": "時間変更",
-          "note": "Sea of dreams130は18:00~解放"
-        },
-        {
-          "date": "2026-11-25",
-          "type": "エリア制限",
-          "note": "Slab 92のホールド外し"
-        },
-        {
-          "date": "2026-11-26",
-          "type": "エリア制限",
-          "note": "緩傾斜エリア封鎖"
-        },
-        {
-          "date": "2026-11-27",
-          "type": "エリア制限",
-          "note": "緩傾斜ホールド替え"
         }
       ]
     },
     "bc-kawagoe::https://b-camp.jp/kawagoe/pickup/": {
-      "text_hash": "71fe2ca15c6e05d07d1a92eda51f5ea0678ad59e72f96a3e2bb944eec8d202f6",
-      "last_changed_at": "2026-11-26T10:08:17+09:00",
-      "published": "2026-11-26",
+      "text_hash": "52ddd2518aaf39d01e9e7a09eee11dd1ddde9eda5a3424eab244e755c183fe07",
+      "last_changed_at": "2026-12-02T23:37:11+09:00",
+      "published": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-30",
+          "type": "休業",
+          "note": "年末年始臨時休業"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "休業",
+          "note": "年末年始臨時休業"
+        },
+        {
+          "date": "2027-01-01",
+          "type": "休業",
+          "note": "年末年始臨時休業"
+        },
+        {
+          "date": "2027-01-02",
+          "type": "休業",
+          "note": "年末年始臨時休業"
+        },
+        {
+          "date": "2027-01-03",
+          "type": "休業",
+          "note": "年末年始臨時休業"
+        },
         {
           "date": "2026-09-22",
           "type": "休業",

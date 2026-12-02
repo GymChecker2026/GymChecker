@@ -217,6 +217,15 @@
   },
   {
     "gym_id": "bpump-akihabara",
+    "date": "2026-12-07",
+    "type": "休業",
+    "note": "施設メンテナンス",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/akiba/12%e6%9c%88%e3%81%ae%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/blog-news/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bpump-akihabara",
     "date": "2026-12-01",
     "type": "エリア制限",
     "note": "2F B Wall ホールド外し 21:00〜",
@@ -558,33 +567,6 @@
     "published": "2026-10-23"
   },
   {
-    "gym_id": "bpump-akihabara",
-    "date": "2026-10-17",
-    "type": "イベント",
-    "note": "土曜日ビギナー道場（担当：イズミヤ、課題：動き系）",
-    "gym_name": null,
-    "source_url": "https://pump-climbing.com/gym/akiba/%e5%9c%9f%e6%9b%9c%e6%97%a5%e3%81%af%e3%83%93%e3%82%ae%e3%83%8a%e3%83%bc%e9%81%93%e5%a0%b4/blog-news/",
-    "published": "2026-10-17"
-  },
-  {
-    "gym_id": "bpump-akihabara",
-    "date": "2026-10-22",
-    "type": "エリア制限",
-    "note": "ホールド外し 21：00-",
-    "gym_name": null,
-    "source_url": "https://pump-climbing.com/gym/akiba/%e6%ac%a1%e9%80%b1%e3%82%bb%e3%83%83%e3%83%88%e6%83%85%e5%a0%b1-%e2%96%b7%e3%80%982f-b-wall%e3%80%99/blog-news/",
-    "published": "2026-10-17"
-  },
-  {
-    "gym_id": "bpump-akihabara",
-    "date": "2026-10-23",
-    "type": "エリア制限",
-    "note": "Route Setting Day",
-    "gym_name": null,
-    "source_url": "https://pump-climbing.com/gym/akiba/%e6%ac%a1%e9%80%b1%e3%82%bb%e3%83%83%e3%83%88%e6%83%85%e5%a0%b1-%e2%96%b7%e3%80%982f-b-wall%e3%80%99/blog-news/",
-    "published": "2026-10-17"
-  },
-  {
     "gym_id": "bpump-ogikubo",
     "date": "2026-12-29",
     "type": "時間変更",
@@ -757,6 +739,15 @@
   },
   {
     "gym_id": "bpump-kawaguchi",
+    "date": "2026-12-09",
+    "type": "イベント",
+    "note": "中級道場",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/pump1/12%e6%9c%88%e6%9c%80%e5%88%9d%e3%81%ae%e4%b8%ad%e7%b4%9a%e9%81%93%e5%a0%b4%e2%80%bc/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bpump-kawaguchi",
     "date": "2026-11-29",
     "type": "イベント",
     "note": "A壁で一日限定特別道場を開催",
@@ -880,6 +871,24 @@
     "gym_name": null,
     "source_url": "https://pump-climbing.com/gym/pump1/special-session/",
     "published": "2026-10-18"
+  },
+  {
+    "gym_id": "bpump-kawasaki",
+    "date": "2026-12-30",
+    "type": "時間変更",
+    "note": "特別営業、祝日料金",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/pump2/pump2-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bpump-kawasaki",
+    "date": "2027-01-02",
+    "type": "時間変更",
+    "note": "特別営業、祝日料金",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/pump2/pump2-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bpump-kawasaki",
@@ -1630,156 +1639,183 @@
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-09-30",
+    "date": "2026-12-02",
     "type": "エリア制限",
-    "note": "Kusa wall Leftのホールド外し",
+    "note": "21:00～KWLのホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-10-01",
+    "date": "2026-12-03",
     "type": "エリア制限",
-    "note": "強傾斜エリア封鎖",
+    "note": "一部エリア封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-10-02",
-    "type": "エリア制限",
-    "note": "強傾斜ホールド替え",
+    "date": "2026-12-04",
+    "type": "時間変更",
+    "note": "強傾斜壁セットにつき18:00～OPEN",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-10-27",
+    "date": "2026-12-11",
     "type": "エリア制限",
-    "note": "緩傾斜ホールド外し",
+    "note": "Sea of dreams130 Spray wallセットにつき一部封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-10-28",
+    "date": "2026-12-23",
     "type": "エリア制限",
-    "note": "強傾斜エリア順次外し",
+    "note": "21:00〜Slab 92のホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-10-31",
-    "type": "イベント",
-    "note": "３rd Anniversary",
+    "date": "2026-12-24",
+    "type": "エリア制限",
+    "note": "一部エリア封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
-    "date": "2026-09-02",
-    "type": "エリア制限",
-    "note": "Kusa wall Leftのホールド外し",
+    "date": "2026-12-25",
+    "type": "時間変更",
+    "note": "緩傾斜セットにつき18:00～OPEN",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-09-03",
-    "type": "エリア制限",
-    "note": "強傾斜エリア封鎖",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-09-04",
-    "type": "エリア制限",
-    "note": "強傾斜ホールド替え",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-09-23",
-    "type": "エリア制限",
-    "note": "Slab 92のホールド外し",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-09-24",
-    "type": "エリア制限",
-    "note": "緩傾斜エリア封鎖",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-09-25",
-    "type": "エリア制限",
-    "note": "緩傾斜ホールド替え",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-11-18",
     "type": "エリア制限",
-    "note": "Sea of dreams130ホールド外し",
+    "note": "オープンからSea of dreams130ホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-11-20",
-    "type": "時間変更",
-    "note": "Sea of dreams130は18:00~解放",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2026-11-25",
-    "type": "エリア制限",
-    "note": "Slab 92のホールド外し",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-11-26",
-    "type": "エリア制限",
-    "note": "緩傾斜エリア封鎖",
+    "type": "時間変更",
+    "note": "14:00 OPEN～緩傾斜エリア封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-11-27",
-    "type": "エリア制限",
-    "note": "緩傾斜ホールド替え",
+    "type": "時間変更",
+    "note": "緩傾斜ホールド替え　18:00~ OPEN",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-11-08"
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-09-30",
+    "type": "エリア制限",
+    "note": "21:00～Kusa wall Leftのホールド外し",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/route/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-10-01",
+    "type": "時間変更",
+    "note": "14:00 OPEN～強傾斜エリア封鎖",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/route/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-10-02",
+    "type": "時間変更",
+    "note": "強傾斜ホールド替え　18:00 OPEN",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/route/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-10-27",
+    "type": "エリア制限",
+    "note": "オープン前に緩傾斜ホールド外し",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/route/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-10-28",
+    "type": "エリア制限",
+    "note": "20:00 〜強傾斜エリア順次外し",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/route/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-kawagoe",
+    "date": "2026-12-30",
+    "type": "休業",
+    "note": "年末年始臨時休業",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kawagoe/pickup/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-kawagoe",
+    "date": "2026-12-31",
+    "type": "休業",
+    "note": "年末年始臨時休業",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kawagoe/pickup/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-kawagoe",
+    "date": "2027-01-01",
+    "type": "休業",
+    "note": "年末年始臨時休業",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kawagoe/pickup/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-kawagoe",
+    "date": "2027-01-02",
+    "type": "休業",
+    "note": "年末年始臨時休業",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kawagoe/pickup/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "bc-kawagoe",
+    "date": "2027-01-03",
+    "type": "休業",
+    "note": "年末年始臨時休業",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kawagoe/pickup/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-kawagoe",
@@ -1788,7 +1824,7 @@
     "note": "施設休館に伴う定休日",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kawagoe/pickup/",
-    "published": "2026-11-26"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "bc-kawagoe",
@@ -1884,9 +1920,9 @@
     "gym_id": "noborock-omiya",
     "date": "2026-12-01",
     "type": "時間変更",
-    "note": "18:30 open",
+    "note": "18:30 open!",
     "gym_name": "大宮店",
-    "source_url": "https://noborock-climbing.com/program/omiya/",
+    "source_url": "https://noborock-climbing.com/program/新宿店/",
     "published": "2026-12-01"
   },
   {
@@ -1896,7 +1932,7 @@
     "note": "18:30 open",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-ikebukuro",
@@ -1905,7 +1941,7 @@
     "note": "17:00 close",
     "gym_name": "池袋店",
     "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-asakusa",
@@ -1920,9 +1956,9 @@
     "gym_id": "noborock-ikebukuro",
     "date": "2026-12-07",
     "type": "エリア制限",
-    "note": "ルートセット",
+    "note": "休業【ルートセット】",
     "gym_name": "池袋店",
-    "source_url": "https://noborock-climbing.com/program/ikebukuro/",
+    "source_url": "https://noborock-climbing.com/program/新宿店/",
     "published": "2026-12-01"
   },
   {
@@ -1938,10 +1974,10 @@
     "gym_id": "noborock-ikebukuro",
     "date": "2026-12-08",
     "type": "時間変更",
-    "note": "18:30 open!",
+    "note": "18:30 open",
     "gym_name": "池袋店",
     "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-asakusa",
@@ -2021,7 +2057,7 @@
     "type": "時間変更",
     "note": "17:00 close",
     "gym_name": "渋谷店",
-    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "source_url": "https://noborock-climbing.com/program/新宿店/",
     "published": "2026-12-01"
   },
   {
@@ -2055,82 +2091,82 @@
     "gym_id": "noborock-shibuya",
     "date": "2026-12-22",
     "type": "時間変更",
-    "note": "18:30 open",
+    "note": "18:30 open!",
     "gym_name": "渋谷店",
-    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "source_url": "https://noborock-climbing.com/program/新宿店/",
     "published": "2026-12-01"
   },
   {
     "gym_id": "noborock-takadanobaba",
     "date": "2026-12-28",
     "type": "時間変更",
-    "note": "18:00 close",
+    "note": "18:00 close（貸切利用の為）",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
-    "date": "2026-10-27",
+    "date": "2025-10-27",
     "type": "セット完了",
     "note": "ルートセット完了",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
-    "date": "2026-11-23",
+    "date": "2025-11-23",
     "type": "時間変更",
     "note": "17:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
-    "date": "2026-11-24",
+    "date": "2025-11-24",
     "type": "休業",
     "note": "",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
-    "date": "2026-11-25",
+    "date": "2025-11-25",
     "type": "時間変更",
     "note": "18:30 open",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
-    "date": "2026-11-01",
+    "date": "2025-11-01",
     "type": "エリア制限",
     "note": "1F 17:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
-    "date": "2026-11-02",
+    "date": "2025-11-02",
     "type": "エリア制限",
     "note": "1F 終日 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
-    "date": "2026-11-03",
-    "type": "時間変更",
+    "date": "2025-11-03",
+    "type": "エリア制限",
     "note": "1F 15:30 open",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2139,7 +2175,205 @@
     "note": "18:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-omiya",
+    "date": "2025-12-01",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "大宮店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2025-12-01",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-ikebukuro",
+    "date": "2025-12-06",
+    "type": "時間変更",
+    "note": "17:00 close",
+    "gym_name": "池袋店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-asakusa",
+    "date": "2025-12-06",
+    "type": "時間変更",
+    "note": "17:00 close",
+    "gym_name": "浅草店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-ikebukuro",
+    "date": "2025-12-07",
+    "type": "休業",
+    "note": "ルートセット",
+    "gym_name": "池袋店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-asakusa",
+    "date": "2025-12-07",
+    "type": "休業",
+    "note": "ルートセット",
+    "gym_name": "浅草店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-ikebukuro",
+    "date": "2025-12-08",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "池袋店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-asakusa",
+    "date": "2025-12-08",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "浅草店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-mizonokuchi",
+    "date": "2025-12-13",
+    "type": "時間変更",
+    "note": "18:45 close",
+    "gym_name": "溝ノ口店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-machida",
+    "date": "2025-12-13",
+    "type": "時間変更",
+    "note": "17:00 close",
+    "gym_name": "町田店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-mizonokuchi",
+    "date": "2025-12-14",
+    "type": "休業",
+    "note": "ルートセット",
+    "gym_name": "溝ノ口店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-machida",
+    "date": "2025-12-14",
+    "type": "休業",
+    "note": "ルートセット",
+    "gym_name": "町田店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-mizonokuchi",
+    "date": "2025-12-15",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "溝ノ口店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-machida",
+    "date": "2025-12-15",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "町田店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-shinjuku",
+    "date": "2025-12-20",
+    "type": "時間変更",
+    "note": "17:00 close",
+    "gym_name": "新宿店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-shibuya",
+    "date": "2025-12-20",
+    "type": "時間変更",
+    "note": "17:00 close",
+    "gym_name": "渋谷店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-shinjuku",
+    "date": "2025-12-21",
+    "type": "休業",
+    "note": "ルートセット",
+    "gym_name": "新宿店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-shibuya",
+    "date": "2025-12-21",
+    "type": "休業",
+    "note": "ルートセット",
+    "gym_name": "渋谷店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-shinjuku",
+    "date": "2025-12-22",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "新宿店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-shibuya",
+    "date": "2025-12-22",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "渋谷店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2025-12-28",
+    "type": "時間変更",
+    "note": "18:00 close",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/shibuya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2026-12-01",
+    "type": "セット完了",
+    "note": "ルートセット完了",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-ikebukuro",
@@ -2147,8 +2381,8 @@
     "type": "休業",
     "note": "ルートセット",
     "gym_name": "池袋店",
-    "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "source_url": "https://noborock-climbing.com/program/ikebukuro/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-asakusa",
@@ -2156,8 +2390,8 @@
     "type": "休業",
     "note": "ルートセット",
     "gym_name": "浅草店",
-    "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-mizonokuchi",
@@ -2165,8 +2399,8 @@
     "type": "休業",
     "note": "ルートセット",
     "gym_name": "溝ノ口店",
-    "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-machida",
@@ -2183,8 +2417,8 @@
     "type": "休業",
     "note": "ルートセット",
     "gym_name": "新宿店",
-    "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2192,34 +2426,115 @@
     "type": "休業",
     "note": "ルートセット",
     "gym_name": "渋谷店",
-    "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-01"
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
   },
   {
-    "gym_id": "noborock-omiya",
-    "date": "2025-11-05",
+    "gym_id": "noborock-takadanobaba",
+    "date": "2026-12-30",
+    "type": "時間変更",
+    "note": "13:00 open – 19:00 close",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2026-12-31",
+    "type": "時間変更",
+    "note": "13:00 open – 19:00 close",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2027-01-01",
+    "type": "休業",
+    "note": "",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2027-01-02",
+    "type": "時間変更",
+    "note": "13:00 open – 19:00 close",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2027-01-03",
+    "type": "時間変更",
+    "note": "17:00 close",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2027-01-04",
+    "type": "休業",
+    "note": "",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-takadanobaba",
+    "date": "2027-01-05",
+    "type": "時間変更",
+    "note": "18:30 open",
+    "gym_name": "高田馬場店",
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-ikebukuro",
+    "date": "2026-11-10",
     "type": "セット完了",
     "note": "ルートセット完了",
-    "gym_name": "大宮店",
-    "source_url": "https://noborock-climbing.com/program/omiya/",
-    "published": "2026-12-01"
+    "gym_name": "池袋店",
+    "source_url": "https://noborock-climbing.com/program/ikebukuro/",
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-omiya",
-    "date": "2025-11-29",
+    "date": "2026-12-01",
+    "type": "セット完了",
+    "note": "ルートセット完了！",
+    "gym_name": "大宮店",
+    "source_url": "https://noborock-climbing.com/program/omiya/",
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-omiya",
+    "date": "2027-01-03",
     "type": "時間変更",
     "note": "17:00 close",
     "gym_name": "大宮店",
     "source_url": "https://noborock-climbing.com/program/omiya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
   },
   {
     "gym_id": "noborock-omiya",
-    "date": "2025-11-30",
+    "date": "2027-01-04",
     "type": "休業",
     "note": "",
     "gym_name": "大宮店",
     "source_url": "https://noborock-climbing.com/program/omiya/",
-    "published": "2026-12-01"
+    "published": "2026-12-02"
+  },
+  {
+    "gym_id": "noborock-omiya",
+    "date": "2027-01-05",
+    "type": "時間変更",
+    "note": "18:30 open！",
+    "gym_name": "大宮店",
+    "source_url": "https://noborock-climbing.com/program/omiya/",
+    "published": "2026-12-02"
   }
 ]
