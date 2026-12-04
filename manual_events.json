@@ -1646,7 +1646,7 @@
       "type": "時間変更",
       "note": "・貸切利用 10:00~14:00 ・通常営業 14:00~23:00 / 貸切利用(営業時間に変更あり)",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1654,7 +1654,7 @@
       "type": "エリア制限",
       "note": "ホールド外し Milky Way / 10:00~23:00 (外しエリアは17時以降登れません)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1662,15 +1662,15 @@
       "type": "セット完了",
       "note": "セット Milky Way / 10:00~23:00 (セットエリアは19時から登れます)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
       "date": "2026-12-06",
       "type": "エリア制限",
-      "note": "ホールド外し ・MONSTER / 10:00~21:00（外しエリアは17時以降登れません）",
+      "note": "ホールド外し ・MONSTER / 10:00~21:00(外しエリアは17時以降登れません)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-shinagawa",
@@ -1678,15 +1678,15 @@
       "type": "時間変更",
       "note": "・貸切利用 10:00~13:00 ・通常営業 13:00~21:00 / 貸切利用(営業時間に変更あり)",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
       "date": "2026-12-07",
       "type": "セット完了",
-      "note": "セット ・MONSTER / 10:00~23:00（セットエリアは19時から登れます）",
+      "note": "セット ・MONSTER / 10:00~23:00(セットエリアは19時から登れます)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1694,7 +1694,7 @@
       "type": "イベント",
       "note": "初心者歓迎 きむきむレッスン 20:00~21:00",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1702,7 +1702,7 @@
       "type": "イベント",
       "note": "TRAINING SESSION 20:30~",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-shinagawa",
@@ -1710,7 +1710,7 @@
       "type": "イベント",
       "note": "SHINA ROCKY'S Fun 18:30~20:30",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1718,7 +1718,7 @@
       "type": "イベント",
       "note": "いろは農園 11:00~17:00",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-shinagawa",
@@ -1726,15 +1726,15 @@
       "type": "エリア制限",
       "note": "ホールド外し ・Step up ・Box ・Fly / 10:00~17:00 (全面ホールド外しの為時短営業)",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
       "date": "2026-12-14",
       "type": "イベント",
-      "note": "6Q~4Q 193in session 20:00~21:00",
+      "note": "6Q〜4Q 193in session 20:00~21:00",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-shinagawa",
@@ -1742,7 +1742,7 @@
       "type": "セット完了",
       "note": "セット ・Step up ・Box ・Fly / 10:00~23:00 (セットエリアは19時から登れます)",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1750,15 +1750,15 @@
       "type": "イベント",
       "note": "TRAINING SESSION 20:30~",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
       "date": "2026-12-17",
       "type": "イベント",
-      "note": "8 LEVELS ピンチ 19:00~",
+      "note": "LEVELS ピンチ 19:00~",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1766,7 +1766,7 @@
       "type": "イベント",
       "note": "全エリア",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1774,7 +1774,7 @@
       "type": "エリア制限",
       "note": "ホールド外し Bulge Black Hole Rocket / 10:00~23:00 (外しエリアは17時以降登れません)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1782,7 +1782,7 @@
       "type": "イベント",
       "note": "全エリア",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1790,23 +1790,23 @@
       "type": "セット完了",
       "note": "セット Bulge Black Hole Rocket / 10:00~23:00 (セットエリアは19時から登れます)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
       "date": "2026-12-20",
       "type": "エリア制限",
-      "note": "ホールド外し ・WELCOME ・BUFFALO ・SHALLOW / 10:00~21:00（外しエリアは17時以降登れません）",
+      "note": "ホールド外し ・WELCOME ・BUFFALO ・SHALLOW / 10:00~21:00(外しエリアは17時以降登れません)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
       "date": "2026-12-21",
       "type": "セット完了",
-      "note": "セット ・WELCOME ・BUFFALO ・SHALLOW / 10:00~23:00（セットエリアは19時から登れます）",
+      "note": "セット ・WELCOME ・BUFFALO ・SHALLOW / 10:00~23:00(セットエリアは19時から登れます)",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1814,7 +1814,7 @@
       "type": "イベント",
       "note": "初心者歓迎 きむきむレッスン 20:00~21:00",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-ryogoku",
@@ -1822,7 +1822,7 @@
       "type": "イベント",
       "note": "みんなで登ろう会 20:00~",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1830,15 +1830,15 @@
       "type": "イベント",
       "note": "TRAINING SESSION 20:30~",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-ryogoku",
       "date": "2026-12-22",
       "type": "エリア制限",
-      "note": "ホールド外し ・Eden ・Shine / 10:00~23:00 (セット替えエリアのみ17時まで)",
+      "note": "ホールド外し •Eden •Shine / 10:00~23:00 (セット替えエリアのみ17時まで)",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1846,15 +1846,15 @@
       "type": "休業",
       "note": "ホールド外し 臨時休業 / 終日休業",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-ryogoku",
       "date": "2026-12-23",
       "type": "休業",
-      "note": "セット ・Eden ・Shine / 終日休業",
+      "note": "セット •Eden •Shine / 終日休業",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1862,7 +1862,7 @@
       "type": "休業",
       "note": "セット / 終日休業",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1870,7 +1870,7 @@
       "type": "休業",
       "note": "セット / 終日休業",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1878,7 +1878,7 @@
       "type": "イベント",
       "note": "193in spray",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1886,7 +1886,7 @@
       "type": "休業",
       "note": "THE BEAST 開催に伴い 臨時休業 / 終日休業",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1894,7 +1894,7 @@
       "type": "イベント",
       "note": "いろは農園 11:00~17:00",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-shinagawa",
@@ -1902,7 +1902,7 @@
       "type": "エリア制限",
       "note": "ホールド外し ・Welcome ・Bubble ・The Face / 10:00~17:00 (全面ホールド外しの為時短営業)",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-shinagawa",
@@ -1910,7 +1910,7 @@
       "type": "セット完了",
       "note": "セット ・Welcome ・Bubble ・The Face / 10:00~23:00 (セットエリアは19時から登れます)",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
@@ -1918,7 +1918,7 @@
       "type": "イベント",
       "note": "祝日料金",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
@@ -1926,7 +1926,7 @@
       "type": "イベント",
       "note": "祝日料金",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-akebonobashi",
@@ -1934,7 +1934,7 @@
       "type": "休業",
       "note": "終日休業",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-funabashi",
@@ -1942,7 +1942,7 @@
       "type": "休業",
       "note": "休業 / 終日休業",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-inzai",
@@ -1950,7 +1950,7 @@
       "type": "休業",
       "note": "終日休業 / 終日休業",
       "source_url": null,
-      "published": "2026-11-27"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-ryogoku",
@@ -1958,7 +1958,7 @@
       "type": "休業",
       "note": "終日休業",
       "source_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-04"
     },
     {
       "gym_id": "rocky-shinagawa",
@@ -1966,7 +1966,7 @@
       "type": "休業",
       "note": "休業 / 終日休業",
       "source_url": null,
-      "published": "2026-11-30"
+      "published": "2026-12-04"
     }
   ],
   "coverage": {
