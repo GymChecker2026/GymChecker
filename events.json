@@ -1486,30 +1486,57 @@
   },
   {
     "gym_id": "bc-kinshicho",
-    "date": "2026-11-25",
+    "date": "2026-12-16",
     "type": "エリア制限",
-    "note": "11月リードエリア\"Leaning Tower\"リニューアルセット",
+    "note": "12月ボルダー全面リニューアルセット",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
+  },
+  {
+    "gym_id": "bc-kinshicho",
+    "date": "2026-12-17",
+    "type": "エリア制限",
+    "note": "12月ボルダー全面リニューアルセット",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kinshicho/route/",
+    "published": "2026-12-05"
+  },
+  {
+    "gym_id": "bc-kinshicho",
+    "date": "2026-12-18",
+    "type": "エリア制限",
+    "note": "12月ボルダー全面リニューアルセット",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kinshicho/route/",
+    "published": "2026-12-05"
+  },
+  {
+    "gym_id": "bc-kinshicho",
+    "date": "2026-11-25",
+    "type": "エリア制限",
+    "note": "11月リードエリア\"Leaning Tower\"リニューアルセット。18：00までは手前のRostrumエリアも一部制限",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/kinshicho/route/",
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
     "date": "2026-11-26",
     "type": "エリア制限",
-    "note": "11月リードエリア\"Leaning Tower\"リニューアルセット",
+    "note": "11月リードエリア\"Leaning Tower\"リニューアルセット。18：00までは手前のRostrumエリアも一部制限",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
     "date": "2026-11-27",
     "type": "エリア制限",
-    "note": "11月リードエリア\"Leaning Tower\"リニューアルセット（18:00まで、手前のRostrumエリアも一部制限）",
+    "note": "11月リードエリア\"Leaning Tower\"リニューアルセット。18：00までは手前のRostrumエリアも一部制限",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
@@ -1518,106 +1545,52 @@
     "note": "11月全面ボルダーリニューアルセット（錦祭りVer.）",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
     "date": "2026-11-19",
     "type": "エリア制限",
-    "note": "11月全面ボルダーリニューアルセット（錦祭りVer.）（夜の２階エリア解放なし、18:00まで）",
+    "note": "11月全面ボルダーリニューアルセット（錦祭りVer.）。夜の2階エリア解放はなし",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
     "date": "2026-11-20",
     "type": "エリア制限",
-    "note": "11月全面ボルダーリニューアルセット（錦祭りVer.）（18:00まで）",
+    "note": "11月全面ボルダーリニューアルセット（錦祭りVer.）",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
     "date": "2026-10-14",
     "type": "エリア制限",
-    "note": "１０月ボルダー全面リニューアルセット",
+    "note": "10月ボルダー全面リニューアルセット",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
     "date": "2026-10-15",
     "type": "エリア制限",
-    "note": "１０月ボルダー全面リニューアルセット",
+    "note": "10月ボルダー全面リニューアルセット",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-kinshicho",
     "date": "2026-10-16",
     "type": "エリア制限",
-    "note": "１０月ボルダー全面リニューアルセット（18:00まで）",
+    "note": "10月ボルダー全面リニューアルセット",
     "gym_name": null,
     "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
-  },
-  {
-    "gym_id": "bc-kinshicho",
-    "date": "2026-09-16",
-    "type": "エリア制限",
-    "note": "９月リードエリア\"Rostrum\"リニューアルセット（12:00～18:00まで奥エリア\"Leaning Tower\"の一部に利用制限）",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
-  },
-  {
-    "gym_id": "bc-kinshicho",
-    "date": "2026-09-17",
-    "type": "エリア制限",
-    "note": "９月リードエリア\"Rostrum\"リニューアルセット（12:00～18:00まで奥エリア\"Leaning Tower\"の一部に利用制限）",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
-  },
-  {
-    "gym_id": "bc-kinshicho",
-    "date": "2026-09-18",
-    "type": "エリア制限",
-    "note": "９月リードエリア\"Rostrum\"リニューアルセット（18:00まで、12:00～18:00まで奥エリア\"Leaning Tower\"の一部に利用制限）",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
-  },
-  {
-    "gym_id": "bc-kinshicho",
-    "date": "2026-09-09",
-    "type": "エリア制限",
-    "note": "９月ボルダー全面リニューアルセット",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
-  },
-  {
-    "gym_id": "bc-kinshicho",
-    "date": "2026-09-10",
-    "type": "エリア制限",
-    "note": "９月ボルダー全面リニューアルセット",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
-  },
-  {
-    "gym_id": "bc-kinshicho",
-    "date": "2026-09-11",
-    "type": "エリア制限",
-    "note": "９月ボルダー全面リニューアルセット（18:00まで）",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/kinshicho/route/",
-    "published": "2026-11-11"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1956,10 +1929,10 @@
     "gym_id": "noborock-takadanobaba",
     "date": "2026-12-01",
     "type": "時間変更",
-    "note": "18:30 open!",
+    "note": "18:30 open",
     "gym_name": "高田馬場店",
-    "source_url": "https://noborock-climbing.com/program/新宿店/",
-    "published": "2026-12-01"
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-ikebukuro",
@@ -2085,7 +2058,7 @@
     "note": "17:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shinjuku",
@@ -2121,16 +2094,16 @@
     "note": "18:30 open",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
     "date": "2026-12-28",
     "type": "時間変更",
-    "note": "貸切利用の為 18:00 close",
+    "note": "18:00 close（貸切利用の為）",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2139,7 +2112,7 @@
     "note": "ルートセット完了",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2148,7 +2121,7 @@
     "note": "17:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2157,7 +2130,7 @@
     "note": "",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2166,7 +2139,7 @@
     "note": "18:30 open",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2175,7 +2148,7 @@
     "note": "1F 17:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2184,7 +2157,7 @@
     "note": "1F 終日 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2193,7 +2166,7 @@
     "note": "1F 15:30 open",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2202,7 +2175,7 @@
     "note": "18:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-ikebukuro",
@@ -2211,7 +2184,7 @@
     "note": "ルートセット",
     "gym_name": "池袋店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-asakusa",
@@ -2220,7 +2193,7 @@
     "note": "ルートセット",
     "gym_name": "浅草店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-mizonokuchi",
@@ -2229,7 +2202,7 @@
     "note": "ルートセット",
     "gym_name": "溝ノ口店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-machida",
@@ -2247,7 +2220,7 @@
     "note": "ルートセット",
     "gym_name": "新宿店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2256,7 +2229,7 @@
     "note": "ルートセット",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2265,25 +2238,25 @@
     "note": "ルートセット完了",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
     "date": "2026-12-30",
     "type": "時間変更",
-    "note": "13:00 open - 19:00 close",
+    "note": "13:00 open – 19:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
     "date": "2026-12-31",
     "type": "時間変更",
-    "note": "13:00 open - 19:00 close",
+    "note": "13:00 open – 19:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2292,16 +2265,16 @@
     "note": "",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
     "date": "2027-01-02",
     "type": "時間変更",
-    "note": "13:00 open - 19:00 close",
+    "note": "13:00 open – 19:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2310,7 +2283,7 @@
     "note": "17:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2319,7 +2292,7 @@
     "note": "",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2328,7 +2301,7 @@
     "note": "18:30 open",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-04"
+    "published": "2026-12-05"
   },
   {
     "gym_id": "noborock-omiya",
