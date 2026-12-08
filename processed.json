@@ -3198,6 +3198,21 @@
           "note": "2F COMPETITION WALL -Right Side- Route Setting Day"
         }
       ]
+    },
+    "https://www.d-b-c.jp/tsunashima/2026/12/10266/": {
+      "published": "2026-12-08",
+      "events": [
+        {
+          "date": "2026-12-29",
+          "type": "時間変更",
+          "note": "12月29日から1月3日まで時間短縮（休業日あり）"
+        },
+        {
+          "date": "2027-01-03",
+          "type": "時間変更",
+          "note": "12月29日から1月3日まで時間短縮（休業日あり）"
+        }
+      ]
     }
   },
   "pages": {
