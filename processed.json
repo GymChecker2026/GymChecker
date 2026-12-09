@@ -3213,6 +3213,16 @@
           "note": "12月29日から1月3日まで時間短縮（休業日あり）"
         }
       ]
+    },
+    "https://pump-climbing.com/gym/pump1/a-b%e5%a3%81%e3%82%b9%e3%83%9a%e3%82%b7%e3%83%a3%e3%83%ab%e9%81%93%e5%a0%b4%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81/": {
+      "published": "2026-12-08",
+      "events": [
+        {
+          "date": "2026-12-12",
+          "type": "イベント",
+          "note": "トップロープ&リードクライミングのスペシャルセッション 14:00～"
+        }
+      ]
     }
   },
   "pages": {
@@ -3887,9 +3897,9 @@
       ]
     },
     "noborock-ikebukuro::https://noborock-climbing.com/program/ikebukuro/": {
-      "text_hash": "dd64de284b1ff23b81aca651e5917dc2d583eb85de3fab0aea55ad32ec468c42",
-      "last_changed_at": "2026-12-08T14:46:59+09:00",
-      "published": "2026-12-08",
+      "text_hash": "c21ea4bd8754939246d1a6880390b59f634e2a0d292c4e4c8cb5419c441eba97",
+      "last_changed_at": "2026-12-09T11:53:48+09:00",
+      "published": "2026-12-09",
       "events": [
         {
           "date": "2026-12-06",
@@ -3905,38 +3915,38 @@
         },
         {
           "date": "2026-12-07",
-          "type": "休業",
-          "note": "ルートセット",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
           "gym_name": "池袋店"
         },
         {
           "date": "2026-12-07",
-          "type": "休業",
-          "note": "ルートセット",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
           "gym_name": "浅草店"
         },
         {
           "date": "2026-12-08",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "池袋店"
         },
         {
           "date": "2026-12-08",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "浅草店"
         },
         {
           "date": "2026-12-01",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "大宮店"
         },
         {
           "date": "2026-12-01",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "高田馬場店"
         },
         {
@@ -3953,26 +3963,26 @@
         },
         {
           "date": "2026-12-14",
-          "type": "休業",
-          "note": "ルートセット",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
           "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-14",
-          "type": "休業",
-          "note": "ルートセット",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
           "gym_name": "町田店"
         },
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "町田店"
         },
         {
@@ -3989,26 +3999,26 @@
         },
         {
           "date": "2026-12-21",
-          "type": "休業",
-          "note": "ルートセット",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-21",
-          "type": "休業",
-          "note": "ルートセット",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
           "gym_name": "渋谷店"
         },
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open",
+          "note": "18:30 open!",
           "gym_name": "渋谷店"
         },
         {
@@ -4016,6 +4026,12 @@
           "type": "時間変更",
           "note": "18:00 close",
           "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
+          "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-30",
@@ -4040,12 +4056,6 @@
           "type": "時間変更",
           "note": "13:00 – 19:00",
           "gym_name": "池袋店"
-        },
-        {
-          "date": "2026-12-31",
-          "type": "休業",
-          "note": "ルートセット",
-          "gym_name": "溝ノ口店"
         }
       ]
     },
@@ -5014,25 +5024,10 @@
       ]
     },
     "bc-higashimurayama::https://b-camp.jp/higashimurayama/pickup/": {
-      "text_hash": "be0fbbc15c375b7cf3d767698e2206a325665ffd001ae8eb6f08966f9ce80020",
-      "last_changed_at": "2026-12-01T19:58:28+09:00",
-      "published": "2026-12-01",
+      "text_hash": "fa5c2a0159ccb9514741b755009e0997aa73de79269eeb68617f4973cfca99e6",
+      "last_changed_at": "2026-12-09T11:53:48+09:00",
+      "published": "2026-12-09",
       "events": [
-        {
-          "date": "2026-10-29",
-          "type": "休業",
-          "note": "3周年イベントに伴う臨時休業"
-        },
-        {
-          "date": "2026-10-30",
-          "type": "休業",
-          "note": "3周年イベントに伴う臨時休業"
-        },
-        {
-          "date": "2026-10-31",
-          "type": "時間変更",
-          "note": "18:00閉店"
-        },
         {
           "date": "2026-12-29",
           "type": "時間変更",
@@ -5041,14 +5036,44 @@
         {
           "date": "2026-12-30",
           "type": "時間変更",
-          "note": "年末営業最終日"
+          "note": "年末最終営業日"
+        },
+        {
+          "date": "2027-01-01",
+          "type": "休業",
+          "note": "年始休業"
+        },
+        {
+          "date": "2027-01-02",
+          "type": "休業",
+          "note": "年始休業"
+        },
+        {
+          "date": "2027-01-03",
+          "type": "時間変更",
+          "note": "営業再開"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "休業",
+          "note": "臨時休業（3周年イベント）"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "休業",
+          "note": "臨時休業（3周年イベント）"
+        },
+        {
+          "date": "2026-10-31",
+          "type": "時間変更",
+          "note": "18:00閉店（早じまい）"
         }
       ]
     },
     "bc-higashimurayama::https://b-camp.jp/higashimurayama/route/": {
-      "text_hash": "a84c6193091d49aa539539d0c6c3801b6b65fe1497b3cd9c38eb705ad46497ae",
-      "last_changed_at": "2026-12-02T23:37:11+09:00",
-      "published": "2026-12-02",
+      "text_hash": "cba17df48be5a286a029871750044b4bd534b19c5cb9ad201f84d9383bb5783f",
+      "last_changed_at": "2026-12-09T11:53:48+09:00",
+      "published": "2026-12-09",
       "events": [
         {
           "date": "2026-12-02",
