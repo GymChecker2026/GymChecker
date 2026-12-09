@@ -712,6 +712,33 @@
   },
   {
     "gym_id": "bpump-yokohama",
+    "date": "2026-12-14",
+    "type": "エリア制限",
+    "note": "2F CENTER ルーフエリア ホールド外し",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/bpump2/2f-center-%e3%83%ab%e3%83%bc%e3%83%88%e3%83%81%e3%82%a7%e3%83%b3%e3%82%b8%ef%bc%81/",
+    "published": "2026-12-09"
+  },
+  {
+    "gym_id": "bpump-yokohama",
+    "date": "2026-12-15",
+    "type": "セット完了",
+    "note": "2F CENTER ルーフエリア 1DAY SET OPEN",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/bpump2/2f-center-%e3%83%ab%e3%83%bc%e3%83%88%e3%83%81%e3%82%a7%e3%83%b3%e3%82%b8%ef%bc%81/",
+    "published": "2026-12-09"
+  },
+  {
+    "gym_id": "bpump-yokohama",
+    "date": "2026-12-16",
+    "type": "セット完了",
+    "note": "2F CENTER ルーフエリア NEW SET OPEN",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/bpump2/2f-center-%e3%83%ab%e3%83%bc%e3%83%88%e3%83%81%e3%82%a7%e3%83%b3%e3%82%b8%ef%bc%81/",
+    "published": "2026-12-09"
+  },
+  {
+    "gym_id": "bpump-yokohama",
     "date": "2026-12-30",
     "type": "時間変更",
     "note": "短縮営業 11:00 – 19:00",
@@ -2010,7 +2037,7 @@
     "gym_id": "noborock-ikebukuro",
     "date": "2026-12-08",
     "type": "時間変更",
-    "note": "18:30 open!",
+    "note": "18:30 open",
     "gym_name": "池袋店",
     "source_url": "https://noborock-climbing.com/program/ikebukuro/",
     "published": "2026-12-09"

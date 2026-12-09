@@ -3223,6 +3223,30 @@
           "note": "トップロープ&リードクライミングのスペシャルセッション 14:00～"
         }
       ]
+    },
+    "https://pump-climbing.com/gym/bpump2/2f-center-%e3%83%ab%e3%83%bc%e3%83%88%e3%83%81%e3%82%a7%e3%83%b3%e3%82%b8%ef%bc%81/": {
+      "published": "2026-12-09",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "type": "エリア制限",
+          "note": "2F CENTER ルーフエリア ホールド外し"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "セット完了",
+          "note": "2F CENTER ルーフエリア 1DAY SET OPEN"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "セット完了",
+          "note": "2F CENTER ルーフエリア NEW SET OPEN"
+        }
+      ]
+    },
+    "https://pump-climbing.com/gym/pump2/%e7%ab%b9%e7%94%b0%e5%89%b5%e3%81%ae%e3%83%ac%e3%83%99%e3%83%ab%e3%82%a2%e3%83%83%e3%83%97%e5%8b%9f%e9%9b%86%e9%96%8b%e5%a7%8b/": {
+      "published": "2026-12-09",
+      "events": []
     }
   },
   "pages": {
@@ -3897,8 +3921,8 @@
       ]
     },
     "noborock-ikebukuro::https://noborock-climbing.com/program/ikebukuro/": {
-      "text_hash": "c21ea4bd8754939246d1a6880390b59f634e2a0d292c4e4c8cb5419c441eba97",
-      "last_changed_at": "2026-12-09T11:53:48+09:00",
+      "text_hash": "2e43a8ccf0e0a6865c867159223622d37b4e795275da8af2106d0b9829ca6b8a",
+      "last_changed_at": "2026-12-09T15:49:53+09:00",
       "published": "2026-12-09",
       "events": [
         {
@@ -3928,25 +3952,25 @@
         {
           "date": "2026-12-08",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "池袋店"
         },
         {
           "date": "2026-12-08",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "浅草店"
         },
         {
           "date": "2026-12-01",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "大宮店"
         },
         {
           "date": "2026-12-01",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "高田馬場店"
         },
         {
@@ -3976,13 +4000,13 @@
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-15",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "町田店"
         },
         {
@@ -4012,13 +4036,13 @@
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-22",
           "type": "時間変更",
-          "note": "18:30 open!",
+          "note": "18:30 open",
           "gym_name": "渋谷店"
         },
         {
