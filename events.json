@@ -820,6 +820,15 @@
   },
   {
     "gym_id": "bpump-kawaguchi",
+    "date": "2026-12-27",
+    "type": "イベント",
+    "note": "ボルダースペシャルセッション（スタッフはなが日本代表選手として課題を作成）",
+    "gym_name": null,
+    "source_url": "https://pump-climbing.com/gym/pump1/top-roplead-special-session/",
+    "published": "2026-12-12"
+  },
+  {
+    "gym_id": "bpump-kawaguchi",
     "date": "2026-12-09",
     "type": "イベント",
     "note": "中級道場",
