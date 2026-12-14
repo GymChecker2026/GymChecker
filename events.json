@@ -1,5 +1,14 @@
 [
   {
+    "gym_id": "dbc-tachikawa",
+    "date": "2026-12-14",
+    "type": "エリア制限",
+    "note": "オートビレイ機メンテナンスのため12月末頃まで使用不可",
+    "gym_name": null,
+    "source_url": "https://www.d-b-c.jp/tachikawa-news/%e3%82%aa%e3%83%bc%e3%83%88%e3%83%93%e3%83%ac%e3%82%a4%e6%a9%9f%e3%83%a1%e3%83%b3%e3%83%86%e3%83%b3%e3%83%8a%e3%83%b3%e3%82%b9%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+    "published": "2026-12-13"
+  },
+  {
     "gym_id": "dbc-tamachi",
     "date": "2026-12-21",
     "type": "休業",
@@ -646,15 +655,6 @@
     "gym_name": null,
     "source_url": "https://pump-climbing.com/gym/akiba/%e6%ac%a1%e9%80%b1%e3%82%bb%e3%83%83%e3%83%88%e6%83%85%e5%a0%b1-%e2%96%b7%e3%80%982f-c-wall%e3%80%99/blog-news/",
     "published": "2026-10-31"
-  },
-  {
-    "gym_id": "bpump-akihabara",
-    "date": "2026-10-29",
-    "type": "セット完了",
-    "note": "3F Back Roof セット完了。8Qから1Qまで全24本。バシバシ系多め、ピンチ課題が多数",
-    "gym_name": null,
-    "source_url": "https://pump-climbing.com/gym/akiba/3f-back-roof-%e3%82%bb%e3%83%83%e3%83%88%e5%ae%8c%e4%ba%86%ef%bc%81/blog-news/",
-    "published": "2026-10-29"
   },
   {
     "gym_id": "bpump-ogikubo",
@@ -2139,7 +2139,7 @@
     "note": "17:00 close",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-shinjuku",
@@ -2175,7 +2175,7 @@
     "note": "18:30 open",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2238,7 +2238,7 @@
     "note": "ルートセット完了",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-shinjuku",
@@ -2247,7 +2247,7 @@
     "note": "ルートセット",
     "gym_name": "新宿店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-shibuya",
@@ -2256,43 +2256,43 @@
     "note": "ルートセット",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-shibuya",
     "date": "2026-12-30",
     "type": "時間変更",
-    "note": "10:00 – 22:00",
+    "note": "10:00 – 22:00（年末年始営業）",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-shibuya",
     "date": "2026-12-31",
     "type": "時間変更",
-    "note": "10:00 – 22:00",
+    "note": "10:00 – 22:00（年末年始営業）",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-shibuya",
     "date": "2027-01-01",
     "type": "時間変更",
-    "note": "10:00 – 22:00",
+    "note": "10:00 – 22:00（年末年始営業）",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-shibuya",
     "date": "2027-01-02",
     "type": "時間変更",
-    "note": "10:00 – 22:00",
+    "note": "10:00 – 22:00（年末年始営業）",
     "gym_name": "渋谷店",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-ikebukuro",
@@ -2319,7 +2319,7 @@
     "note": "ルートセット",
     "gym_name": "溝ノ口",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-machida",
@@ -2337,7 +2337,7 @@
     "note": "ルートセット",
     "gym_name": "溝ノ口",
     "source_url": "https://noborock-climbing.com/program/shibuya/",
-    "published": "2026-12-12"
+    "published": "2026-12-14"
   },
   {
     "gym_id": "noborock-takadanobaba",

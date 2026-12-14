@@ -3349,6 +3349,16 @@
     "https://pump-climbing.com/gym/pump1/12%e6%9c%88%e7%ac%ac2%e9%80%b1%e3%81%ae%e5%88%9d%e7%b4%9a%e9%81%93%e5%a0%b4/": {
       "published": "2026-12-13",
       "events": []
+    },
+    "https://www.d-b-c.jp/tachikawa-news/%e3%82%aa%e3%83%bc%e3%83%88%e3%83%93%e3%83%ac%e3%82%a4%e6%a9%9f%e3%83%a1%e3%83%b3%e3%83%86%e3%83%b3%e3%83%8a%e3%83%b3%e3%82%b9%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/": {
+      "published": "2026-12-13",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "type": "エリア制限",
+          "note": "オートビレイ機メンテナンスのため12月末頃まで使用不可"
+        }
+      ]
     }
   },
   "pages": {
@@ -3516,9 +3526,9 @@
       ]
     },
     "noborock-shibuya::https://noborock-climbing.com/program/shibuya/": {
-      "text_hash": "1c3138feeb69928b32d834c542f36910c7796ecbf61c66e6ede6919d81488230",
-      "last_changed_at": "2026-12-12T17:56:37+09:00",
-      "published": "2026-12-12",
+      "text_hash": "582571cbc1dc98da7ad0af70ac88ceee859f892a43fc523b9d78d4d7af5869f9",
+      "last_changed_at": "2026-12-14T16:09:53+09:00",
+      "published": "2026-12-14",
       "events": [
         {
           "date": "2025-11-25",
@@ -3565,25 +3575,25 @@
         {
           "date": "2026-12-30",
           "type": "時間変更",
-          "note": "10:00 – 22:00",
+          "note": "10:00 – 22:00（年末年始営業）",
           "gym_name": "渋谷店"
         },
         {
           "date": "2026-12-31",
           "type": "時間変更",
-          "note": "10:00 – 22:00",
+          "note": "10:00 – 22:00（年末年始営業）",
           "gym_name": "渋谷店"
         },
         {
           "date": "2027-01-01",
           "type": "時間変更",
-          "note": "10:00 – 22:00",
+          "note": "10:00 – 22:00（年末年始営業）",
           "gym_name": "渋谷店"
         },
         {
           "date": "2027-01-02",
           "type": "時間変更",
-          "note": "10:00 – 22:00",
+          "note": "10:00 – 22:00（年末年始営業）",
           "gym_name": "渋谷店"
         },
         {
