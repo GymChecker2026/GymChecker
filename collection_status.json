@@ -1,131 +1,127 @@
 [
   {
     "gym_id": "noborock-shinjuku",
-    "status": "failure",
-    "fetched_at": "2026-12-14T19:01:42+09:00",
-    "error": "500 Server Error: Internal Server Error for url: https://noborock-climbing.com/program/%E6%96%B0%E5%AE%BF%E5%BA%97/"
+    "status": "success",
+    "fetched_at": "2026-12-15T22:28:36+09:00"
   },
   {
     "gym_id": "noborock-shibuya",
     "status": "success",
-    "fetched_at": "2026-12-14T19:01:42+09:00"
+    "fetched_at": "2026-12-15T22:28:47+09:00"
   },
   {
     "gym_id": "noborock-takadanobaba",
     "status": "success",
-    "fetched_at": "2026-12-14T19:01:56+09:00"
+    "fetched_at": "2026-12-15T22:28:58+09:00"
   },
   {
     "gym_id": "noborock-asakusa",
     "status": "success",
-    "fetched_at": "2026-12-14T19:02:10+09:00"
+    "fetched_at": "2026-12-15T22:29:10+09:00"
   },
   {
     "gym_id": "noborock-ikebukuro",
-    "status": "failure",
-    "fetched_at": "2026-12-14T19:02:21+09:00",
-    "error": "500 Server Error: Internal Server Error for url: https://noborock-climbing.com/program/ikebukuro/"
+    "status": "success",
+    "fetched_at": "2026-12-15T22:29:10+09:00"
   },
   {
     "gym_id": "noborock-machida",
-    "status": "failure",
-    "fetched_at": "2026-12-14T19:02:22+09:00",
-    "error": "500 Server Error: Internal Server Error for url: https://noborock-climbing.com/program/machida/"
+    "status": "success",
+    "fetched_at": "2026-12-15T22:29:24+09:00"
   },
   {
     "gym_id": "noborock-mizonokuchi",
     "status": "success",
-    "fetched_at": "2026-12-14T19:02:24+09:00"
+    "fetched_at": "2026-12-15T22:29:35+09:00"
   },
   {
     "gym_id": "noborock-omiya",
-    "status": "failure",
-    "fetched_at": "2026-12-14T19:02:40+09:00",
-    "error": "500 Server Error: Internal Server Error for url: https://noborock-climbing.com/program/omiya/"
+    "status": "success",
+    "fetched_at": "2026-12-15T22:29:36+09:00"
   },
   {
     "gym_id": "dbc-tachikawa",
     "status": "success",
-    "fetched_at": "2026-12-14T19:02:41+09:00"
+    "fetched_at": "2026-12-15T22:29:50+09:00"
   },
   {
     "gym_id": "dbc-tamachi",
     "status": "success",
-    "fetched_at": "2026-12-14T19:02:53+09:00"
+    "fetched_at": "2026-12-15T22:29:59+09:00"
   },
   {
     "gym_id": "dbc-tsunashima",
     "status": "success",
-    "fetched_at": "2026-12-14T19:03:19+09:00"
+    "fetched_at": "2026-12-15T22:30:24+09:00"
   },
   {
     "gym_id": "dbc-honatsugi",
     "status": "success",
-    "fetched_at": "2026-12-14T19:03:42+09:00"
+    "fetched_at": "2026-12-15T22:30:45+09:00"
   },
   {
     "gym_id": "dbc-yokohama",
     "status": "success",
-    "fetched_at": "2026-12-14T19:04:29+09:00"
+    "fetched_at": "2026-12-15T22:31:28+09:00"
   },
   {
     "gym_id": "dbc-kawasaki",
     "status": "success",
-    "fetched_at": "2026-12-14T19:04:48+09:00"
+    "fetched_at": "2026-12-15T22:31:46+09:00"
   },
   {
     "gym_id": "bpump-akihabara",
     "status": "success",
-    "fetched_at": "2026-12-14T19:04:54+09:00"
+    "fetched_at": "2026-12-15T22:31:52+09:00"
   },
   {
     "gym_id": "bpump-ogikubo",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:04+09:00"
+    "fetched_at": "2026-12-15T22:31:59+09:00"
   },
   {
     "gym_id": "bpump-yokohama",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:08+09:00"
+    "fetched_at": "2026-12-15T22:32:06+09:00"
   },
   {
     "gym_id": "bpump-kawaguchi",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:15+09:00"
+    "fetched_at": "2026-12-15T22:32:12+09:00"
   },
   {
     "gym_id": "bpump-kawasaki",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:30+09:00"
+    "fetched_at": "2026-12-15T22:32:28+09:00"
   },
   {
     "gym_id": "bc-shinjuku",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:38+09:00"
+    "fetched_at": "2026-12-15T22:32:33+09:00"
   },
   {
     "gym_id": "bc-shinbashi",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:43+09:00"
+    "fetched_at": "2026-12-15T22:32:38+09:00"
   },
   {
     "gym_id": "bc-edogawabashi",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:53+09:00"
+    "fetched_at": "2026-12-15T22:32:45+09:00"
   },
   {
     "gym_id": "bc-kinshicho",
     "status": "success",
-    "fetched_at": "2026-12-14T19:05:59+09:00"
+    "fetched_at": "2026-12-15T22:32:50+09:00"
   },
   {
     "gym_id": "bc-higashimurayama",
     "status": "success",
-    "fetched_at": "2026-12-14T19:06:08+09:00"
+    "fetched_at": "2026-12-15T22:32:59+09:00"
   },
   {
     "gym_id": "bc-kawagoe",
     "status": "success",
-    "fetched_at": "2026-12-14T19:06:15+09:00"
+    "fetched_at": "2026-12-15T22:33:08+09:00"
   }
 ]
