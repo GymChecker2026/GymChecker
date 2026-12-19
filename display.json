@@ -23,7 +23,7 @@
     "official_url": "https://noborock-climbing.com/program/新宿店/",
     "instagram_url": "https://www.instagram.com/noborock_shinjuku/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:24:53+09:00",
+    "fetched_at": "2026-12-20T05:29:56+09:00",
     "last_changed_at": "2026-12-15T22:28:36+09:00",
     "events": [
       {
@@ -46,8 +46,8 @@
         "date": "2026-12-21",
         "type": "休業",
         "note": "ルートセット",
-        "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -116,31 +116,31 @@
     "official_url": "https://noborock-climbing.com/program/shibuya/",
     "instagram_url": "https://www.instagram.com/noborock_shibuya/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:24:54+09:00",
-    "last_changed_at": "2026-12-19T06:17:22+09:00",
+    "fetched_at": "2026-12-20T05:29:57+09:00",
+    "last_changed_at": "2026-12-20T05:29:56+09:00",
     "events": [
       {
         "date": "2026-12-20",
         "type": "時間変更",
         "note": "17:00 close",
         "source_url": "https://noborock-climbing.com/program/shibuya/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-12-21",
         "type": "エリア制限",
         "note": "休業【ルートセット】",
-        "source_url": "https://noborock-climbing.com/program/shibuya/",
-        "published": "2026-12-19",
+        "source_url": "https://noborock-climbing.com/program/新宿店/",
+        "published": "2026-12-15",
         "source": "auto"
       },
       {
         "date": "2026-12-21",
         "type": "休業",
         "note": "ルートセット",
-        "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -148,7 +148,39 @@
         "type": "時間変更",
         "note": "18:30 open",
         "source_url": "https://noborock-climbing.com/program/shibuya/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
+        "source": "auto"
+      },
+      {
+        "date": "2026-12-30",
+        "type": "時間変更",
+        "note": "10:00 – 22:00",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
+        "source": "auto"
+      },
+      {
+        "date": "2026-12-31",
+        "type": "時間変更",
+        "note": "10:00 – 22:00",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
+        "source": "auto"
+      },
+      {
+        "date": "2027-01-01",
+        "type": "時間変更",
+        "note": "10:00 – 22:00",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
+        "source": "auto"
+      },
+      {
+        "date": "2027-01-02",
+        "type": "時間変更",
+        "note": "10:00 – 22:00",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
         "source": "auto"
       }
     ]
@@ -177,15 +209,15 @@
     "official_url": "https://noborock-climbing.com/program/takadanobaba/",
     "instagram_url": "https://www.instagram.com/noborock_takadanobaba/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:24:57+09:00",
-    "last_changed_at": "2026-12-18T06:29:02+09:00",
+    "fetched_at": "2026-12-20T05:30:10+09:00",
+    "last_changed_at": "2026-12-20T05:29:56+09:00",
     "events": [
       {
         "date": "2026-12-01",
         "type": "時間変更",
         "note": "18:30 open",
-        "source_url": "https://noborock-climbing.com/program/新宿店/",
-        "published": "2026-12-15",
+        "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -193,15 +225,15 @@
         "type": "セット完了",
         "note": "ルートセット完了",
         "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-12-28",
         "type": "時間変更",
-        "note": "貸切利用の為18:00 close",
+        "note": "18:00 close（貸切利用の為）",
         "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -209,7 +241,7 @@
         "type": "時間変更",
         "note": "13:00 open – 19:00 close",
         "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -217,15 +249,15 @@
         "type": "時間変更",
         "note": "13:00 open – 19:00 close",
         "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2027-01-01",
         "type": "休業",
-        "note": "",
+        "note": "年末年始休業",
         "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -233,7 +265,15 @@
         "type": "時間変更",
         "note": "13:00 open – 19:00 close",
         "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "published": "2026-12-20",
+        "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
+        "type": "時間変更",
+        "note": "17:00 close",
+        "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+        "published": "2026-12-20",
         "source": "auto"
       }
     ]
@@ -262,7 +302,7 @@
     "official_url": "https://noborock-climbing.com/program/浅草店/",
     "instagram_url": "https://www.instagram.com/noborock_asakusa/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:00+09:00",
+    "fetched_at": "2026-12-20T05:30:23+09:00",
     "last_changed_at": "2026-12-14T19:01:42+09:00",
     "events": [
       {
@@ -363,47 +403,39 @@
     "official_url": "https://noborock-climbing.com/program/ikebukuro/",
     "instagram_url": "https://www.instagram.com/noborock_ikebukuro/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:03+09:00",
-    "last_changed_at": "2026-12-19T06:17:22+09:00",
+    "fetched_at": "2026-12-20T05:30:24+09:00",
+    "last_changed_at": "2026-12-20T05:29:56+09:00",
     "events": [
-      {
-        "date": "2026-11-10",
-        "type": "セット完了",
-        "note": "ルートセット完了",
-        "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
-        "source": "auto"
-      },
       {
         "date": "2026-12-06",
         "type": "時間変更",
         "note": "17:00 close",
         "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-12-07",
         "type": "エリア制限",
         "note": "休業【ルートセット】",
-        "source_url": "https://noborock-climbing.com/program/新宿店/",
-        "published": "2026-12-15",
+        "source_url": "https://noborock-climbing.com/program/ikebukuro/",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-12-07",
         "type": "休業",
         "note": "ルートセット",
-        "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-12-08",
         "type": "時間変更",
-        "note": "18:30 open",
+        "note": "18:30 open!",
         "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -411,7 +443,7 @@
         "type": "時間変更",
         "note": "13:00 – 19:00",
         "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -419,7 +451,7 @@
         "type": "時間変更",
         "note": "13:00 – 19:00",
         "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -427,7 +459,7 @@
         "type": "時間変更",
         "note": "13:00 – 19:00",
         "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -435,7 +467,7 @@
         "type": "時間変更",
         "note": "13:00 – 19:00",
         "source_url": "https://noborock-climbing.com/program/ikebukuro/",
-        "published": "2026-12-19",
+        "published": "2026-12-20",
         "source": "auto"
       }
     ]
@@ -464,7 +496,7 @@
     "official_url": "https://noborock-climbing.com/program/machida/",
     "instagram_url": "https://www.instagram.com/noborock_machida/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:06+09:00",
+    "fetched_at": "2026-12-20T05:30:37+09:00",
     "last_changed_at": "2026-12-15T22:28:36+09:00",
     "events": [
       {
@@ -495,8 +527,8 @@
         "date": "2026-12-14",
         "type": "休業",
         "note": "ルートセット",
-        "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-        "published": "2026-12-18",
+        "source_url": "https://noborock-climbing.com/program/shibuya/",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -573,7 +605,7 @@
     "official_url": "https://noborock-climbing.com/program/mizonokuchi/",
     "instagram_url": "https://www.instagram.com/noborock_mizonokuchi/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:09+09:00",
+    "fetched_at": "2026-12-20T05:30:38+09:00",
     "last_changed_at": "2026-12-14T19:01:42+09:00",
     "events": [
       {
@@ -674,7 +706,7 @@
     "official_url": "https://noborock-climbing.com/program/omiya/",
     "instagram_url": "https://www.instagram.com/noborock_omiya/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:12+09:00",
+    "fetched_at": "2026-12-20T05:30:41+09:00",
     "last_changed_at": "2026-12-15T22:28:36+09:00",
     "events": [
       {
@@ -724,6 +756,14 @@
         "source_url": "https://noborock-climbing.com/program/omiya/",
         "published": "2026-12-15",
         "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
+        "type": "時間変更",
+        "note": "17:00 close",
+        "source_url": "https://noborock-climbing.com/program/omiya/",
+        "published": "2026-12-15",
+        "source": "auto"
       }
     ]
   },
@@ -751,7 +791,7 @@
     "official_url": "https://www.d-b-c.jp/top/tachikawa/",
     "instagram_url": "https://www.instagram.com/dbouldering_tachikawa/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:15+09:00",
+    "fetched_at": "2026-12-20T05:30:44+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -788,17 +828,9 @@
     "official_url": "https://www.d-b-c.jp/top/tamachi/",
     "instagram_url": "https://www.instagram.com/dbouldering_tamachi/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:25+09:00",
+    "fetched_at": "2026-12-20T05:30:52+09:00",
     "last_changed_at": null,
     "events": [
-      {
-        "date": "2026-11-06",
-        "type": "時間変更",
-        "note": "一部マットの補修メンテナンスのため営業時間を13時～に変更",
-        "source_url": "https://www.d-b-c.jp/tamachi-news/%e3%80%90%e7%b7%8a%e6%80%a5%e5%91%8a%e7%9f%a5%e3%80%91%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e5%a4%89%e6%9b%b4%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-        "published": "2026-11-04",
-        "source": "auto"
-      },
       {
         "date": "2026-11-09",
         "type": "エリア制限",
@@ -913,7 +945,7 @@
     "official_url": "https://www.d-b-c.jp/top/tsunashima/",
     "instagram_url": "https://www.instagram.com/dbouldering_tsunashima/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:25:56+09:00",
+    "fetched_at": "2026-12-20T05:31:17+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -934,6 +966,14 @@
       },
       {
         "date": "2026-12-29",
+        "type": "時間変更",
+        "note": "12月29日から1月3日まで時間短縮（休業日あり）",
+        "source_url": "https://www.d-b-c.jp/tsunashima/2026/12/10266/",
+        "published": "2026-12-08",
+        "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
         "type": "時間変更",
         "note": "12月29日から1月3日まで時間短縮（休業日あり）",
         "source_url": "https://www.d-b-c.jp/tsunashima/2026/12/10266/",
@@ -966,7 +1006,7 @@
     "official_url": "https://www.d-b-c.jp/top/honatsugi/",
     "instagram_url": "https://www.instagram.com/dbouldering_honatsugi/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:26:19+09:00",
+    "fetched_at": "2026-12-20T05:31:41+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -1051,7 +1091,7 @@
     "official_url": "https://www.d-b-c.jp/top/yokohama/",
     "instagram_url": "https://www.instagram.com/dbouldering_yokohama/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:27:06+09:00",
+    "fetched_at": "2026-12-20T05:32:25+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -1092,26 +1132,9 @@
     "official_url": "https://www.d-b-c.jp/top/kawasaki/",
     "instagram_url": "https://www.instagram.com/dbouldering_kawasaki/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:27:27+09:00",
+    "fetched_at": "2026-12-20T05:32:43+09:00",
     "last_changed_at": null,
-    "events": [
-      {
-        "date": "2026-11-01",
-        "type": "イベント",
-        "note": "ワンデイセット",
-        "source_url": "https://www.d-b-c.jp/kawasaki-news/2026%e5%b9%b411%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc",
-        "published": "2026-11-04",
-        "source": "auto"
-      },
-      {
-        "date": "2026-11-29",
-        "type": "時間変更",
-        "note": "キッズスクール休講のため10:00オープン",
-        "source_url": "https://www.d-b-c.jp/kawasaki-news/2026%e5%b9%b411%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc",
-        "published": "2026-11-04",
-        "source": "auto"
-      }
-    ]
+    "events": []
   },
   {
     "gym_id": "bpump-akihabara",
@@ -1141,7 +1164,7 @@
     "official_url": "https://pump-climbing.com/gym/akiba/",
     "instagram_url": "https://www.instagram.com/bpumptokyo/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:27:33+09:00",
+    "fetched_at": "2026-12-20T05:32:45+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -1519,6 +1542,14 @@
         "source_url": "https://pump-climbing.com/gym/akiba/41235-2/blog-news/",
         "published": "2026-12-14",
         "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
+        "type": "時間変更",
+        "note": "通常営業再開",
+        "source_url": "https://pump-climbing.com/gym/akiba/41235-2/blog-news/",
+        "published": "2026-12-14",
+        "source": "auto"
       }
     ]
   },
@@ -1546,7 +1577,7 @@
     "official_url": "https://pump-climbing.com/gym/bpump/",
     "instagram_url": "https://www.instagram.com/bpump_ogikubo/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:27:39+09:00",
+    "fetched_at": "2026-12-20T05:32:51+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -1628,6 +1659,14 @@
         "source_url": "https://pump-climbing.com/gym/bpump/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/",
         "published": "2026-12-01",
         "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
+        "type": "時間変更",
+        "note": "10:00-21:00",
+        "source_url": "https://pump-climbing.com/gym/bpump/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/",
+        "published": "2026-12-01",
+        "source": "auto"
       }
     ]
   },
@@ -1659,7 +1698,7 @@
     "official_url": "https://pump-climbing.com/gym/bpump2/",
     "instagram_url": "https://www.instagram.com/bpumpyokohama/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:27:46+09:00",
+    "fetched_at": "2026-12-20T05:32:57+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -1804,17 +1843,9 @@
     "official_url": "https://pump-climbing.com/gym/pump1/",
     "instagram_url": "https://www.instagram.com/pump1_kawaguchi/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:27:51+09:00",
+    "fetched_at": "2026-12-20T05:33:01+09:00",
     "last_changed_at": null,
     "events": [
-      {
-        "date": "2026-11-11",
-        "type": "イベント",
-        "note": "中級道場（毎週水曜日、テーマ：デッドポイント）",
-        "source_url": "https://pump-climbing.com/gym/pump1/11%e6%9c%88%e6%9c%80%e5%88%9d%e3%81%ae%e4%b8%ad%e7%b4%9a%e9%81%93%e5%a0%b4%e2%80%bc/",
-        "published": "2026-11-04",
-        "source": "auto"
-      },
       {
         "date": "2026-11-18",
         "type": "イベント",
@@ -1934,6 +1965,22 @@
         "source_url": "https://pump-climbing.com/gym/pump1/top-roplead-special-session/",
         "published": "2026-12-12",
         "source": "auto"
+      },
+      {
+        "date": "2026-12-30",
+        "type": "時間変更",
+        "note": "年末営業最終日",
+        "source_url": "https://pump-climbing.com/gym/pump1/pump1%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/",
+        "published": "2026-12-19",
+        "source": "auto"
+      },
+      {
+        "date": "2027-01-02",
+        "type": "時間変更",
+        "note": "年始営業開始",
+        "source_url": "https://pump-climbing.com/gym/pump1/pump1%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/",
+        "published": "2026-12-19",
+        "source": "auto"
       }
     ]
   },
@@ -1969,7 +2016,7 @@
     "official_url": "https://pump-climbing.com/gym/pump2/",
     "instagram_url": "https://www.instagram.com/pump2climbing/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:28:03+09:00",
+    "fetched_at": "2026-12-20T05:33:13+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -2070,7 +2117,7 @@
     "official_url": "https://www.rockyclimbing.com/shinagawa/",
     "instagram_url": "https://www.instagram.com/shina_rocky/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:29:13+09:00",
+    "fetched_at": "2026-12-20T05:34:18+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -2219,7 +2266,7 @@
     "official_url": "https://www.rockyclimbing.com/shinjukuakebonobashi/",
     "instagram_url": "https://www.instagram.com/jyuku_rocky/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:29:13+09:00",
+    "fetched_at": "2026-12-20T05:34:18+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -2384,7 +2431,7 @@
     "official_url": "https://www.rockyclimbing.com/ryougoku/",
     "instagram_url": "https://www.instagram.com/ryougoku_rocky/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:29:13+09:00",
+    "fetched_at": "2026-12-20T05:34:18+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -2485,7 +2532,7 @@
     "official_url": "https://www.rockyclimbing.com/inzai/",
     "instagram_url": "https://www.instagram.com/inzairocky/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:29:13+09:00",
+    "fetched_at": "2026-12-20T05:34:18+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -2714,7 +2761,7 @@
     "official_url": "https://www.rockyclimbing.com/tsukubaami/",
     "instagram_url": "https://www.instagram.com/tsukuba_ami_rocky/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:29:13+09:00",
+    "fetched_at": "2026-12-20T05:34:18+09:00",
     "last_changed_at": null,
     "events": []
   },
@@ -2742,7 +2789,7 @@
     "official_url": "https://www.rockyclimbing.com/funabashi/",
     "instagram_url": "https://www.instagram.com/funabashirocky/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:29:13+09:00",
+    "fetched_at": "2026-12-20T05:34:18+09:00",
     "last_changed_at": null,
     "events": [
       {
@@ -2923,7 +2970,7 @@
     "official_url": "https://b-camp.jp/shinjuku/",
     "instagram_url": "https://www.instagram.com/basecamp_shinjuku/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:28:09+09:00",
+    "fetched_at": "2026-12-20T05:33:17+09:00",
     "last_changed_at": "2026-12-18T06:29:02+09:00",
     "events": [
       {
@@ -3040,17 +3087,9 @@
     "official_url": "https://b-camp.jp/shinbashi/",
     "instagram_url": "https://www.instagram.com/basecamp_shinbashi/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:28:15+09:00",
+    "fetched_at": "2026-12-20T05:33:23+09:00",
     "last_changed_at": "2026-11-30T08:18:54+09:00",
     "events": [
-      {
-        "date": "2026-10-20",
-        "type": "時間変更",
-        "note": "18:00OPEN ラインセットリニューアル",
-        "source_url": "https://b-camp.jp/shinbashi/route/",
-        "published": "2026-11-28",
-        "source": "auto"
-      },
       {
         "date": "2026-10-26",
         "type": "エリア制限",
@@ -3133,7 +3172,7 @@
     "official_url": "https://b-camp.jp/edogawabashi/",
     "instagram_url": "https://www.instagram.com/basecamp_edogawabashi/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:28:22+09:00",
+    "fetched_at": "2026-12-20T05:33:29+09:00",
     "last_changed_at": "2026-12-12T17:56:37+09:00",
     "events": [
       {
@@ -3279,6 +3318,14 @@
         "source_url": "https://b-camp.jp/edogawabashi/pickup/",
         "published": "2026-12-12",
         "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
+        "type": "時間変更",
+        "note": "10:00〜21:00",
+        "source_url": "https://b-camp.jp/edogawabashi/pickup/",
+        "published": "2026-12-12",
+        "source": "auto"
       }
     ]
   },
@@ -3306,7 +3353,7 @@
     "official_url": "https://b-camp.jp/kinshicho/",
     "instagram_url": "https://www.instagram.com/basecamp_kinshicho/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:28:28+09:00",
+    "fetched_at": "2026-12-20T05:33:35+09:00",
     "last_changed_at": "2026-12-05T09:09:51+09:00",
     "events": [
       {
@@ -3427,7 +3474,7 @@
     "official_url": "https://b-camp.jp/higashimurayama/",
     "instagram_url": "https://www.instagram.com/basecamp_higashimurayama/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:28:34+09:00",
+    "fetched_at": "2026-12-20T05:33:41+09:00",
     "last_changed_at": "2026-12-09T11:53:48+09:00",
     "events": [
       {
@@ -3581,6 +3628,14 @@
         "source_url": "https://b-camp.jp/higashimurayama/pickup/",
         "published": "2026-12-09",
         "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
+        "type": "時間変更",
+        "note": "営業再開",
+        "source_url": "https://b-camp.jp/higashimurayama/pickup/",
+        "published": "2026-12-09",
+        "source": "auto"
       }
     ]
   },
@@ -3612,55 +3667,55 @@
     "official_url": "https://b-camp.jp/kawagoe/",
     "instagram_url": "https://www.instagram.com/basecamp_kawagoe/",
     "fetch_status": "success",
-    "fetched_at": "2026-12-19T10:28:41+09:00",
-    "last_changed_at": "2026-12-02T23:37:11+09:00",
+    "fetched_at": "2026-12-20T05:33:47+09:00",
+    "last_changed_at": "2026-12-20T05:29:56+09:00",
     "events": [
       {
         "date": "2026-10-21",
         "type": "エリア制限",
-        "note": "Biographie ~ Instruction Wall (右面) セット日",
+        "note": "Biographie ~ Instruction Wall (右面) セット作業",
         "source_url": "https://b-camp.jp/kawagoe/route/",
-        "published": "2026-11-22",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-11-04",
         "type": "エリア制限",
-        "note": "Grande Face ~ Berlin (左面) セット日",
+        "note": "Grande Face ~ Berlin (左面) セット作業",
         "source_url": "https://b-camp.jp/kawagoe/route/",
-        "published": "2026-11-22",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-11-11",
         "type": "エリア制限",
-        "note": "Berlin ~ Demi Lune (奥面) セット日",
+        "note": "Berlin ~ Demi Lune (奥面) セット作業",
         "source_url": "https://b-camp.jp/kawagoe/route/",
-        "published": "2026-11-22",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-11-25",
         "type": "エリア制限",
-        "note": "Biographie ~ Instruction Wall (右面) セット日",
+        "note": "Biographie ~ Instruction Wall (右面) セット作業",
         "source_url": "https://b-camp.jp/kawagoe/route/",
-        "published": "2026-11-22",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-12-09",
         "type": "エリア制限",
-        "note": "Grande Face ~ Berlin (左面) セット日",
+        "note": "Grande Face ~ Berlin (左面) セット作業",
         "source_url": "https://b-camp.jp/kawagoe/route/",
-        "published": "2026-11-22",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
         "date": "2026-12-16",
         "type": "エリア制限",
-        "note": "Berlin ~ Demi Lune (奥面) セット日",
+        "note": "Berlin ~ Demi Lune (奥面) セット作業",
         "source_url": "https://b-camp.jp/kawagoe/route/",
-        "published": "2026-11-22",
+        "published": "2026-12-20",
         "source": "auto"
       },
       {
@@ -3689,6 +3744,14 @@
       },
       {
         "date": "2027-01-02",
+        "type": "休業",
+        "note": "年末年始臨時休業",
+        "source_url": "https://b-camp.jp/kawagoe/pickup/",
+        "published": "2026-12-02",
+        "source": "auto"
+      },
+      {
+        "date": "2027-01-03",
         "type": "休業",
         "note": "年末年始臨時休業",
         "source_url": "https://b-camp.jp/kawagoe/pickup/",
