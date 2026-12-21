@@ -3545,6 +3545,30 @@
           "note": "HANA SPECIAL SESSION 16時開催"
         }
       ]
+    },
+    "https://pump-climbing.com/gym/pump1/%e3%81%bb%e3%81%93%e3%82%89%e8%aa%b2%e9%a1%8c%e5%a4%89%e6%9b%b4%e4%b8%ad/": {
+      "published": "2026-12-21",
+      "events": []
+    },
+    "https://pump-climbing.com/gym/pump2/friction-labs-x-%e6%a8%8b%e5%8f%a3%e7%b4%94%e8%a3%95-%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e9%96%8b%e5%82%ac%ef%bc%81%ef%bc%81/": {
+      "published": "2026-12-21",
+      "events": [
+        {
+          "date": "2026-12-29",
+          "type": "イベント",
+          "note": "ボルダーセルフジャッチコンペ（フリクションラボコラボ）"
+        },
+        {
+          "date": "2027-01-02",
+          "type": "イベント",
+          "note": "リードセルフジャッチコンペ（フリクションラボコラボ）"
+        },
+        {
+          "date": "2027-01-03",
+          "type": "イベント",
+          "note": "リードセルフジャッチコンペ・サブイベント（フリクションラボコラボ）"
+        }
+      ]
     }
   },
   "pages": {
@@ -3694,9 +3718,9 @@
       ]
     },
     "noborock-shibuya::https://noborock-climbing.com/program/shibuya/": {
-      "text_hash": "0417694aa6ee0d40201da5c899b92ce91cb4bb7a3f700d5e831b1dbdba4d0e76",
-      "last_changed_at": "2026-12-21T05:43:02+09:00",
-      "published": "2026-12-21",
+      "text_hash": "53bc063fc8b1dadbc89955dae6b219db0553c5550568d5bc0a4281ef2302117a",
+      "last_changed_at": "2026-12-22T08:48:03+09:00",
+      "published": "2026-12-22",
       "events": [
         {
           "date": "2025-11-25",
@@ -4165,9 +4189,9 @@
       ]
     },
     "noborock-ikebukuro::https://noborock-climbing.com/program/ikebukuro/": {
-      "text_hash": "114d5b5505006fca9cd5e874ba9c4b7d2858ee2261306bb9a49ffe76d5c4a340",
-      "last_changed_at": "2026-12-21T05:43:02+09:00",
-      "published": "2026-12-21",
+      "text_hash": "5d677226f95124975d5ed78d57f0634260b5ca6aca015c6ccd8a89d0e4d62b88",
+      "last_changed_at": "2026-12-22T08:48:03+09:00",
+      "published": "2026-12-22",
       "events": [
         {
           "date": "2026-11-10",
@@ -4210,18 +4234,6 @@
           "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "浅草店"
-        },
-        {
-          "date": "2026-12-01",
-          "type": "時間変更",
-          "note": "18:30 open",
-          "gym_name": "大宮店"
-        },
-        {
-          "date": "2026-12-01",
-          "type": "時間変更",
-          "note": "18:30 open",
-          "gym_name": "高田馬場店"
         },
         {
           "date": "2026-12-13",
@@ -4278,10 +4290,28 @@
           "gym_name": "渋谷店"
         },
         {
+          "date": "2026-12-01",
+          "type": "時間変更",
+          "note": "18:30 open",
+          "gym_name": "大宮店"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "時間変更",
+          "note": "18:30 open",
+          "gym_name": "高田馬場店"
+        },
+        {
           "date": "2026-12-28",
           "type": "時間変更",
           "note": "18:00 close",
           "gym_name": "高田馬場店"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "エリア制限",
+          "note": "休業【ルートセット】",
+          "gym_name": "溝ノ口店"
         },
         {
           "date": "2026-12-30",
@@ -4306,12 +4336,6 @@
           "type": "時間変更",
           "note": "13:00 – 19:00",
           "gym_name": "池袋店"
-        },
-        {
-          "date": "2026-12-31",
-          "type": "エリア制限",
-          "note": "休業【ルートセット】",
-          "gym_name": "溝ノ口店"
         }
       ]
     },
