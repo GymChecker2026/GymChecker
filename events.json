@@ -1734,70 +1734,52 @@
     "note": "営業時間が通常と異なる",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-12-30",
     "type": "時間変更",
-    "note": "年末最終営業日",
+    "note": "年末営業最終日",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2027-01-01",
-    "type": "休業",
-    "note": "年始休業",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
-  },
-  {
-    "gym_id": "bc-higashimurayama",
-    "date": "2027-01-02",
-    "type": "休業",
-    "note": "年始休業",
-    "gym_name": null,
-    "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2027-01-03",
     "type": "時間変更",
-    "note": "営業再開",
+    "note": "年始通常営業開始",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-10-29",
     "type": "休業",
-    "note": "臨時休業（3周年イベント）",
+    "note": "3周年イベントに伴う臨時休業",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-10-30",
     "type": "休業",
-    "note": "臨時休業（3周年イベント）",
+    "note": "3周年イベントに伴う臨時休業",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-10-31",
     "type": "時間変更",
-    "note": "18:00閉店（早じまい）",
+    "note": "18:00閉店",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/pickup/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1806,7 +1788,7 @@
     "note": "21:00～KWLのホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1815,7 +1797,7 @@
     "note": "一部エリア封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1824,7 +1806,7 @@
     "note": "強傾斜壁セットにつき18:00～OPEN",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1833,7 +1815,7 @@
     "note": "Sea of dreams130 Spray wallセットにつき一部封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1842,7 +1824,7 @@
     "note": "21:00〜Slab 92のホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1851,7 +1833,7 @@
     "note": "一部エリア封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1860,7 +1842,7 @@
     "note": "緩傾斜セットにつき18:00～OPEN",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1869,7 +1851,16 @@
     "note": "オープンからSea of dreams130ホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
+  },
+  {
+    "gym_id": "bc-higashimurayama",
+    "date": "2026-11-25",
+    "type": "エリア制限",
+    "note": "21:00〜Slab 92のホールド外し",
+    "gym_name": null,
+    "source_url": "https://b-camp.jp/higashimurayama/route/",
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1878,16 +1869,16 @@
     "note": "14:00 OPEN～緩傾斜エリア封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-11-27",
     "type": "時間変更",
-    "note": "緩傾斜ホールド替え　18:00~ OPEN",
+    "note": "緩傾斜ホールド替え　18:00～OPEN",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1896,7 +1887,7 @@
     "note": "21:00～Kusa wall Leftのホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1905,7 +1896,7 @@
     "note": "14:00 OPEN～強傾斜エリア封鎖",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1914,7 +1905,7 @@
     "note": "強傾斜ホールド替え　18:00 OPEN",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
@@ -1923,16 +1914,16 @@
     "note": "オープン前に緩傾斜ホールド外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-higashimurayama",
     "date": "2026-10-28",
     "type": "エリア制限",
-    "note": "20:00 〜強傾斜エリア順次外し",
+    "note": "20:00～強傾斜エリア順次外し",
     "gym_name": null,
     "source_url": "https://b-camp.jp/higashimurayama/route/",
-    "published": "2026-12-09"
+    "published": "2026-12-22"
   },
   {
     "gym_id": "bc-kawagoe",
