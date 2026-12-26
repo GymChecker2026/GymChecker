@@ -2,126 +2,126 @@
   {
     "gym_id": "noborock-shinjuku",
     "status": "success",
-    "fetched_at": "2026-12-26T11:25:57+09:00"
+    "fetched_at": "2026-12-27T06:03:58+09:00"
   },
   {
     "gym_id": "noborock-shibuya",
     "status": "success",
-    "fetched_at": "2026-12-26T11:25:58+09:00"
+    "fetched_at": "2026-12-27T06:04:08+09:00"
   },
   {
     "gym_id": "noborock-takadanobaba",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:01+09:00"
+    "fetched_at": "2026-12-27T06:04:20+09:00"
   },
   {
     "gym_id": "noborock-asakusa",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:04+09:00"
+    "fetched_at": "2026-12-27T06:04:21+09:00"
   },
   {
     "gym_id": "noborock-ikebukuro",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:07+09:00"
+    "fetched_at": "2026-12-27T06:04:24+09:00"
   },
   {
     "gym_id": "noborock-machida",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:10+09:00"
+    "fetched_at": "2026-12-27T06:04:37+09:00"
   },
   {
     "gym_id": "noborock-mizonokuchi",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:13+09:00"
+    "fetched_at": "2026-12-27T06:04:47+09:00"
   },
   {
     "gym_id": "noborock-omiya",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:16+09:00"
+    "fetched_at": "2026-12-27T06:04:48+09:00"
   },
   {
     "gym_id": "dbc-tachikawa",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:19+09:00"
+    "fetched_at": "2026-12-27T06:04:52+09:00"
   },
   {
     "gym_id": "dbc-tamachi",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:28+09:00"
+    "fetched_at": "2026-12-27T06:05:01+09:00"
   },
   {
     "gym_id": "dbc-tsunashima",
     "status": "success",
-    "fetched_at": "2026-12-26T11:26:53+09:00"
+    "fetched_at": "2026-12-27T06:05:28+09:00"
   },
   {
     "gym_id": "dbc-honatsugi",
     "status": "success",
-    "fetched_at": "2026-12-26T11:27:17+09:00"
+    "fetched_at": "2026-12-27T06:05:51+09:00"
   },
   {
     "gym_id": "dbc-yokohama",
     "status": "success",
-    "fetched_at": "2026-12-26T11:28:06+09:00"
+    "fetched_at": "2026-12-27T06:06:41+09:00"
   },
   {
     "gym_id": "dbc-kawasaki",
     "status": "success",
-    "fetched_at": "2026-12-26T11:28:28+09:00"
+    "fetched_at": "2026-12-27T06:07:04+09:00"
   },
   {
     "gym_id": "bpump-akihabara",
     "status": "success",
-    "fetched_at": "2026-12-26T11:28:31+09:00"
+    "fetched_at": "2026-12-27T06:07:07+09:00"
   },
   {
     "gym_id": "bpump-ogikubo",
     "status": "success",
-    "fetched_at": "2026-12-26T11:28:39+09:00"
+    "fetched_at": "2026-12-27T06:07:13+09:00"
   },
   {
     "gym_id": "bpump-yokohama",
     "status": "success",
-    "fetched_at": "2026-12-26T11:28:45+09:00"
+    "fetched_at": "2026-12-27T06:07:19+09:00"
   },
   {
     "gym_id": "bpump-kawaguchi",
     "status": "success",
-    "fetched_at": "2026-12-26T11:28:52+09:00"
+    "fetched_at": "2026-12-27T06:07:25+09:00"
   },
   {
     "gym_id": "bpump-kawasaki",
     "status": "success",
-    "fetched_at": "2026-12-26T11:29:06+09:00"
+    "fetched_at": "2026-12-27T06:07:37+09:00"
   },
   {
     "gym_id": "bc-shinjuku",
     "status": "success",
-    "fetched_at": "2026-12-26T11:29:13+09:00"
+    "fetched_at": "2026-12-27T06:07:43+09:00"
   },
   {
     "gym_id": "bc-shinbashi",
     "status": "success",
-    "fetched_at": "2026-12-26T11:29:19+09:00"
+    "fetched_at": "2026-12-27T06:07:49+09:00"
   },
   {
     "gym_id": "bc-edogawabashi",
     "status": "success",
-    "fetched_at": "2026-12-26T11:29:29+09:00"
+    "fetched_at": "2026-12-27T06:07:59+09:00"
   },
   {
     "gym_id": "bc-kinshicho",
     "status": "success",
-    "fetched_at": "2026-12-26T11:29:37+09:00"
+    "fetched_at": "2026-12-27T06:08:07+09:00"
   },
   {
     "gym_id": "bc-higashimurayama",
     "status": "success",
-    "fetched_at": "2026-12-26T11:29:43+09:00"
+    "fetched_at": "2026-12-27T06:08:13+09:00"
   },
   {
     "gym_id": "bc-kawagoe",
     "status": "success",
-    "fetched_at": "2026-12-26T11:29:51+09:00"
+    "fetched_at": "2026-12-27T06:08:19+09:00"
   }
 ]
