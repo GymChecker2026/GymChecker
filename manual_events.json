@@ -1975,6 +1975,102 @@
       "note": "休業 / 終日休業",
       "source_url": null,
       "published": "2026-12-04"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-01",
+      "type": "休業",
+      "note": "終日休業 / 終日休業",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-07",
+      "type": "エリア制限",
+      "note": "ホールド外し Planet UFO / 10:00~23:00 (外しエリアは17時以降登れません)",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-08",
+      "type": "セット完了",
+      "note": "セット Planet UFO / 10:00~23:00 (セットエリアは19時から登れます)",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-11",
+      "type": "イベント",
+      "note": "いろは農園 11:00~17:00",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-12",
+      "type": "エリア制限",
+      "note": "ホールド外し STAR / 10:00~23:00 (外しエリアは17時以降登れません)",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-13",
+      "type": "セット完了",
+      "note": "セット STAR / 10:00~23:00 (セットエリアは19時から登れます)",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-18",
+      "type": "イベント",
+      "note": "193in session 20:00~21:00",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-21",
+      "type": "エリア制限",
+      "note": "ホールド外し MilkyWay / 10:00~23:00 (外しエリアは17時以降登れません)",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-22",
+      "type": "セット完了",
+      "note": "セット MilkyWay / 10:00~23:00 (セットエリアは19時から登れます)",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-25",
+      "type": "イベント",
+      "note": "初心者歓迎 きむきむレッスン 20:00~21:00",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-29",
+      "type": "イベント",
+      "note": "193in spray 17:00~",
+      "source_url": null,
+      "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-inzai",
+      "date": "2027-01-30",
+      "type": "イベント",
+      "note": "いろは農園 11:00~17:00",
+      "source_url": null,
+      "published": "2026-12-29"
     }
   ],
   "coverage": {

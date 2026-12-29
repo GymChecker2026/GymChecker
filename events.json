@@ -2037,10 +2037,10 @@
     "gym_id": "noborock-takadanobaba",
     "date": "2026-12-01",
     "type": "時間変更",
-    "note": "18:30 open!",
+    "note": "18:30 open",
     "gym_name": "高田馬場店",
-    "source_url": "https://noborock-climbing.com/program/新宿店/",
-    "published": "2026-12-27"
+    "source_url": "https://noborock-climbing.com/program/takadanobaba/",
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-ikebukuro",
@@ -2181,10 +2181,10 @@
     "gym_id": "noborock-takadanobaba",
     "date": "2026-12-28",
     "type": "時間変更",
-    "note": "貸切利用の為 18:00 close",
+    "note": "18:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-shinjuku",
@@ -2355,7 +2355,7 @@
     "note": "ルートセット完了",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2364,7 +2364,7 @@
     "note": "13:00 open – 19:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2373,7 +2373,7 @@
     "note": "13:00 open – 19:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2382,7 +2382,7 @@
     "note": "",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2391,7 +2391,7 @@
     "note": "13:00 open – 19:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2400,7 +2400,7 @@
     "note": "17:00 close",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2409,7 +2409,7 @@
     "note": "",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-takadanobaba",
@@ -2418,7 +2418,7 @@
     "note": "18:30 open",
     "gym_name": "高田馬場店",
     "source_url": "https://noborock-climbing.com/program/takadanobaba/",
-    "published": "2026-12-28"
+    "published": "2026-12-29"
   },
   {
     "gym_id": "noborock-asakusa",
