@@ -2,12 +2,12 @@
   {
     "gym_id": "rocky-tsukuba",
     "date": "slot0",
-    "reason": "読み取りに失敗: 400 messages.0.content.0.image.source.base64: The image was specified using the image/png media type, but the image appears to be a image/jpeg image (request_id: req_011CiYqbn9JYfuvEzvTkWS9b, path: /v1/messages, type: invalid_request_error)"
+    "reason": "読み取りに失敗: 400 messages.0.content.0.image.source.base64: The image was specified using the image/png media type, but the image appears to be a image/jpeg image (request_id: req_011CiZ3q2gg9zAZaH3iVR23d, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "gym_id": "rocky-tsukuba",
     "date": "slot1",
-    "reason": "読み取りに失敗: 400 messages.0.content.0.image.source.base64: The image was specified using the image/png media type, but the image appears to be a image/jpeg image (request_id: req_011CiYqc24DTYQzf4WUVqCyZ, path: /v1/messages, type: invalid_request_error)"
+    "reason": "読み取りに失敗: 400 messages.0.content.0.image.source.base64: The image was specified using the image/png media type, but the image appears to be a image/jpeg image (request_id: req_011CiZ3qHDYLJFT7wXBNb3bF, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "gym_id": "rocky-funabashi",
