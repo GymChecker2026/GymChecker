@@ -3699,6 +3699,25 @@
     "https://pump-climbing.com/gym/akiba/1%e6%9c%88%e3%81%ae%e3%82%b3%e3%83%b3%e3%83%87%e3%82%a3%e3%82%b7%e3%83%a7%e3%83%8b%e3%83%b3%e3%82%b0%e3%82%b1%e3%82%a2%e3%82%b9%e3%82%b1%e3%82%b8%e3%83%a5%e3%83%bc%e3%83%ab-2/blog-news/": {
       "published": "2026-12-29",
       "events": []
+    },
+    "https://pump-climbing.com/gym/akiba/%e3%80%902026%e5%b9%b4%e3%80%91-%e5%b9%b4%e5%86%85%e3%81%ae%e5%96%b6%e6%a5%ad%e7%b5%82%e4%ba%86%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/blog-news/": {
+      "published": "2026-12-30",
+      "events": [
+        {
+          "date": "2026-12-30",
+          "type": "休業",
+          "note": "年内営業終了"
+        },
+        {
+          "date": "2027-01-03",
+          "type": "時間変更",
+          "note": "営業再開 10:00から"
+        }
+      ]
+    },
+    "https://pump-climbing.com/gym/pump2/2026%e5%b9%b4%e3%82%82%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%86%e3%81%94%e3%81%96%e3%81%be%e3%81%97%e3%81%9f%ef%bc%812027%e5%b9%b4%e3%82%82pump2%e3%81%a7%e5%90%84%e7%a8%ae%e3%82%b9%e3%82%af/": {
+      "published": "2026-12-31",
+      "events": []
     }
   },
   "pages": {
@@ -3866,178 +3885,184 @@
       ]
     },
     "noborock-shibuya::https://noborock-climbing.com/program/shibuya/": {
-      "text_hash": "e2766074abf6df0e613e78bdffed9ee685676d207ea327f7d53dcf0816cec580",
-      "last_changed_at": "2026-12-30T07:50:02+09:00",
-      "published": "2026-12-30",
+      "text_hash": "67f982b5481064a7047edc0a605777e8a3b107218624598021386732ebc1cdc5",
+      "last_changed_at": "2026-12-31T09:09:22+09:00",
+      "published": "2026-12-31",
       "events": [
         {
           "date": "2026-12-01",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "大宮店"
         },
         {
           "date": "2026-12-01",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "高田馬場店"
         },
         {
           "date": "2026-12-06",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "池袋店"
         },
         {
           "date": "2026-12-06",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "浅草店"
         },
         {
           "date": "2026-12-07",
-          "type": "エリア制限（ホールド外し、メンテナンス、セット作業、Route Setting Day、エリアクローズを含む）",
+          "type": "エリア制限",
           "note": "休業【ルートセット】",
           "gym_name": "池袋店"
         },
         {
           "date": "2026-12-07",
-          "type": "エリア制限（ホールド外し、メンテナンス、セット作業、Route Setting Day、エリアクローズを含む）",
+          "type": "エリア制限",
           "note": "休業【ルートセット】",
           "gym_name": "浅草店"
         },
         {
           "date": "2026-12-08",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "池袋店"
         },
         {
           "date": "2026-12-08",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "浅草店"
         },
         {
           "date": "2026-12-13",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "町田店"
         },
         {
           "date": "2026-12-14",
-          "type": "エリア制限（ホールド外し、メンテナンス、セット作業、Route Setting Day、エリアクローズを含む）",
+          "type": "エリア制限",
           "note": "休業【ルートセット】",
           "gym_name": "町田店"
         },
         {
           "date": "2026-12-15",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "町田店"
         },
         {
           "date": "2026-12-20",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-20",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "渋谷店"
         },
         {
           "date": "2026-12-21",
-          "type": "エリア制限（ホールド外し、メンテナンス、セット作業、Route Setting Day、エリアクローズを含む）",
+          "type": "エリア制限",
           "note": "休業【ルートセット】",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-21",
-          "type": "エリア制限（ホールド外し、メンテナンス、セット作業、Route Setting Day、エリアクローズを含む）",
+          "type": "エリア制限",
           "note": "休業【ルートセット】",
           "gym_name": "渋谷店"
         },
         {
           "date": "2026-12-22",
           "type": "セット完了",
-          "note": "",
+          "note": "ルートセット完了",
+          "gym_name": "渋谷店"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "時間変更",
+          "note": "18:30 open",
           "gym_name": "新宿店"
         },
         {
           "date": "2026-12-22",
-          "type": "セット完了",
-          "note": "",
+          "type": "時間変更",
+          "note": "18:30 open",
           "gym_name": "渋谷店"
         },
         {
           "date": "2026-12-28",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "18:00 close",
           "gym_name": "高田馬場店"
         },
         {
           "date": "2026-12-30",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "10:00 – 22:00",
-          "gym_name": ""
+          "gym_name": "渋谷店"
         },
         {
           "date": "2026-12-31",
-          "type": "エリア制限（ホールド外し、メンテナンス、セット作業、Route Setting Day、エリアクローズを含む）",
+          "type": "時間変更",
+          "note": "10:00 – 22:00",
+          "gym_name": "渋谷店"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "エリア制限",
           "note": "休業【ルートセット】",
           "gym_name": "溝ノ口店"
         },
         {
-          "date": "2026-12-31",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
-          "note": "10:00 – 22:00",
-          "gym_name": ""
-        },
-        {
           "date": "2027-01-01",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "10:00 – 22:00",
-          "gym_name": ""
+          "gym_name": "渋谷店"
         },
         {
           "date": "2027-01-02",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "10:00 – 22:00",
-          "gym_name": ""
+          "gym_name": "渋谷店"
         },
         {
           "date": "2027-01-13",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "17:00 open",
           "gym_name": "渋谷店"
         },
         {
           "date": "2027-01-24",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "17:00 close",
           "gym_name": "渋谷店"
         },
         {
           "date": "2027-01-25",
           "type": "休業",
-          "note": "",
+          "note": "close",
           "gym_name": "渋谷店"
         },
         {
           "date": "2027-01-26",
-          "type": "時間変更（早じまい、遅い開店、祝日営業、営業再開を含む）",
+          "type": "時間変更",
           "note": "18:30 open",
           "gym_name": "渋谷店"
         }
       ]
     },
     "noborock-takadanobaba::https://noborock-climbing.com/program/takadanobaba/": {
-      "text_hash": "a3591adadcab20a1bd6890324fb4f16c25feb65d7c86c94608d5d63f114fd185",
-      "last_changed_at": "2026-12-29T13:15:00+09:00",
-      "published": "2026-12-29",
+      "text_hash": "a4eef65ab13e1824bc9a7d7527bf64179564cdf80d5fd86b9c8e4f0a7ecdef0b",
+      "last_changed_at": "2026-12-31T09:09:22+09:00",
+      "published": "2026-12-31",
       "events": [
         {
           "date": "2026-12-01",
@@ -4157,13 +4182,13 @@
           "date": "2026-12-30",
           "type": "時間変更",
           "note": "13:00 open – 19:00 close",
-          "gym_name": "高田馬場店"
+          "gym_name": ""
         },
         {
           "date": "2026-12-31",
           "type": "時間変更",
           "note": "13:00 open – 19:00 close",
-          "gym_name": "高田馬場店"
+          "gym_name": ""
         },
         {
           "date": "2026-12-31",
@@ -4175,13 +4200,13 @@
           "date": "2027-01-01",
           "type": "休業",
           "note": "",
-          "gym_name": "高田馬場店"
+          "gym_name": ""
         },
         {
           "date": "2027-01-02",
           "type": "時間変更",
           "note": "13:00 open – 19:00 close",
-          "gym_name": "高田馬場店"
+          "gym_name": ""
         },
         {
           "date": "2027-01-03",
@@ -4355,12 +4380,12 @@
       ]
     },
     "noborock-ikebukuro::https://noborock-climbing.com/program/ikebukuro/": {
-      "text_hash": "ff2bc5304862862cd69af770b3b0526eba2d2b918916dcfbab9144b07854a2b1",
-      "last_changed_at": "2026-12-29T13:15:00+09:00",
-      "published": "2026-12-29",
+      "text_hash": "7f4b0735d6edf5262178430c6e6dc4e6442969819056d94518a147d2f1b22585",
+      "last_changed_at": "2026-12-31T09:09:22+09:00",
+      "published": "2026-12-31",
       "events": [
         {
-          "date": "2025-11-10",
+          "date": "2026-11-10",
           "type": "セット完了",
           "note": "ルートセット完了",
           "gym_name": "池袋店"

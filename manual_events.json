@@ -1977,6 +1977,14 @@
       "published": "2026-12-04"
     },
     {
+      "gym_id": "rocky-akebonobashi",
+      "date": "2027-01-01",
+      "type": "休業",
+      "note": "休業 / 終日休業",
+      "source_url": null,
+      "published": "2026-12-31"
+    },
+    {
       "gym_id": "rocky-inzai",
       "date": "2027-01-01",
       "type": "休業",
@@ -1985,12 +1993,36 @@
       "published": "2026-12-29"
     },
     {
+      "gym_id": "rocky-ryogoku",
+      "date": "2027-01-01",
+      "type": "休業",
+      "note": "終日休業",
+      "source_url": null,
+      "published": "2026-12-31"
+    },
+    {
       "gym_id": "rocky-shinagawa",
       "date": "2027-01-01",
       "type": "休業",
       "note": "休業 / 終日休業",
       "source_url": null,
       "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-akebonobashi",
+      "date": "2027-01-03",
+      "type": "エリア制限",
+      "note": "ホールド外し ・ Jack ・ Lagoon ・ Queen ・ King / 10:00~21:00（外しエリアは17時以降登れません）",
+      "source_url": null,
+      "published": "2026-12-31"
+    },
+    {
+      "gym_id": "rocky-akebonobashi",
+      "date": "2027-01-04",
+      "type": "セット完了",
+      "note": "セット ・ Jack ・ Lagoon ・ Queen ・ King / 10:00~23:00（セットエリアは19時から登れます）",
+      "source_url": null,
+      "published": "2026-12-31"
     },
     {
       "gym_id": "rocky-inzai",
@@ -2049,12 +2081,36 @@
       "published": "2026-12-29"
     },
     {
+      "gym_id": "rocky-akebonobashi",
+      "date": "2027-01-14",
+      "type": "イベント",
+      "note": "8 LEVELS 足技",
+      "source_url": null,
+      "published": "2026-12-31"
+    },
+    {
       "gym_id": "rocky-shinagawa",
       "date": "2027-01-15",
       "type": "イベント",
       "note": "SHINA ROCKY'S CLIMBING SESH' 18:30~20:30",
       "source_url": null,
       "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-akebonobashi",
+      "date": "2027-01-17",
+      "type": "エリア制限",
+      "note": "ホールド外し ・ Monster / 10:00~21:00（外しエリアは17時以降登れません）",
+      "source_url": null,
+      "published": "2026-12-31"
+    },
+    {
+      "gym_id": "rocky-akebonobashi",
+      "date": "2027-01-18",
+      "type": "セット完了",
+      "note": "セット ・ Monster / 10:00~23:00（セットエリアは19時から登れます）",
+      "source_url": null,
+      "published": "2026-12-31"
     },
     {
       "gym_id": "rocky-inzai",
@@ -2103,6 +2159,22 @@
       "note": "セット ・Step up ・Box ・Fly / 10:00~23:00 (セットエリアは19時から登れます)",
       "source_url": null,
       "published": "2026-12-29"
+    },
+    {
+      "gym_id": "rocky-ryogoku",
+      "date": "2027-01-26",
+      "type": "エリア制限",
+      "note": "ホールド外し ・Welcome ・Happiness / 10:00~23:00 (セット替えエリアのみ17時まで)",
+      "source_url": null,
+      "published": "2026-12-31"
+    },
+    {
+      "gym_id": "rocky-ryogoku",
+      "date": "2027-01-27",
+      "type": "休業",
+      "note": "セット ・Welcome ・Happiness / 終日休業",
+      "source_url": null,
+      "published": "2026-12-31"
     },
     {
       "gym_id": "rocky-inzai",
